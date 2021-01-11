@@ -41,11 +41,11 @@ Repos and areas to check
 | manager | https://github.com/Seagate/cortx-manager | #cortx-manager | https://github.com/Seagate/cortx-manager/issues | https://github.com/Seagate/cortx-manager/discussions |
 | monitor | https://github.com/Seagate/cortx-monitor| #cortx-manager | https://github.com/Seagate/cortx-monitor/issues | https://github.com/Seagate/cortx-monitor/discussions |
 | ha | https://github.com/Seagate/cortx-ha| #cortx-ha| https://github.com/Seagate/cortx-ha/issues | https://github.com/Seagate/cortx-ha/discussions |
-| hare | https://github.com/Seagate/cortx-hare | #cortx-hare | https://github.com/Seagate/cortx-hare/issues | https://github.com/Seagate/cortx-hare /discussions |
-| posix | https://github.com/Seagate/cortx-posix | #cortx-posix | https://github.com/Seagate/cortx-posix/issues | https://github.com/Seagate/cortx-posix /discussions |
+| hare | https://github.com/Seagate/cortx-hare | #cortx-hare | https://github.com/Seagate/cortx-hare/issues | https://github.com/Seagate/cortx-hare/discussions |
+| posix | https://github.com/Seagate/cortx-posix | #cortx-posix | https://github.com/Seagate/cortx-posix/issues | https://github.com/Seagate/cortx-posix/discussions |
 | prvsnr | https://github.com/Seagate/cortx-prvsnr | #cortx-prvsnr | https://github.com/Seagate/cortx-prvsnr/issues | https://github.com/Seagate/cortx-prvsnr/discussions |
 | utils | https://github.com/Seagate/cortx-utils |  | https://github.com/Seagate/cortx-utils/issues | https://github.com/Seagate/cortx-utils/discussions |
-| experiments | https://github.com/Seagate/cortx-experiments |  | https://github.com/Seagate/cortx-experiments /issues | https://github.com/Seagate/cortx-experiments/discussions |
+| experiments | https://github.com/Seagate/cortx-experiments |  | https://github.com/Seagate/cortx-experiments/issues | https://github.com/Seagate/cortx-experiments/discussions |
 
 
 
