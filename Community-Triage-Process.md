@@ -3,11 +3,11 @@ Questions? justin.woo@seagate.com
 
 Triage members:  
 ===============
-- [Justin Woo] (https://github.com/justinzw) 
-- [Patrick Hession] (https://github.com/hessio) 
-- [Venky Padmanabhan] (https://github.com/VenkyOS)
-- [Saumya Sunder] (https://github.com/Saumya-Sunder) 
-- [Mayur Gupta] (https://github.com/TechWriter-Mayur)
+* [Justin Woo](https://github.com/justinzw) 
+* [Patrick Hession](https://github.com/hessio) 
+* [Venky Padmanabhan](https://github.com/VenkyOS)
+* [Saumya Sunder](https://github.com/Saumya-Sunder) 
+* [Mayur Gupta](https://github.com/TechWriter-Mayur)
 
 Process: 
 ===============
