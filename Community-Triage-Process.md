@@ -13,13 +13,14 @@ Triage members:
 Process: 
 ===============
 1. If the problem has not already been resolved by someone outside the triage team. 
-     1. Acknowledge within 24 hours that we have seen the issue (excluding weekends)  
+     1. Acknowledge within 24 hours that we have seen the issue (excluding weekends, holidays, PTO)  
      2. Reproduce the issue and acknowledge whether we can/cannot reproduce the issue. 
      3. Stay on the issue until it’s closed 
      4. If necessary, engage a member of the engineering team to help.  Continue to stay on to make sure that person properly and expeditiously handles the issue.  Officially, Mukul Malhotra provides L2 support for us.
      4. If it requires more than 4 hours of support then make sure issue is in github project-board and properly assigned and updated. 
 2. Report summary in #cortx-community-triage 
 3. Document it (if needed) to help the community not run into the same issue in the future
+4. Post a daily status (excluding weekends, holidays, PTO) in the [Slack cortx-community-triage channel](https://cortxcommunity.slack.com/archives/C01GTK6PHLG) (even if no issues were seen).
 
 Distribution of responsibilities: 
 ==
