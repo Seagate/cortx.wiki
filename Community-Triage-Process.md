@@ -10,8 +10,13 @@ Triage members:
 * [Mayur Gupta](https://github.com/TechWriter-Mayur)
 * [Mukul Malhotra (L2)](https://github.com/mukul-seagate11)
 
-Process: 
+Each triage member should scan their areas of responsibility on a daily basis (excluding weekends, holidays, PTO) for any newly reported issues, questions, bugs, etc reported by our external community.  Note that our innersource community is part of our external community.  For each item found, each triage member should follow the below process.
+
+Process For Each Item Found: 
 ===============
+0. If the item was reported by a known member of the Seagate CORTX team, then it can be ignored.  Otherwise, continue to Step 1.
+     1. To help identify whether the person is a member of the Seagate CORTX team, the [cortx_people.py script](/Seagate/cortx/blob/main/metrics/cortx_people.py) can be used.
+     2. If the identify of the member cannot be identified, then continue to Step 1.
 1. If the problem has not already been resolved by someone outside the triage team. 
      1. Acknowledge within 24 hours that we have seen the issue (excluding weekends, holidays, PTO)  
      2. Reproduce the issue and acknowledge whether we can/cannot reproduce the issue. 
