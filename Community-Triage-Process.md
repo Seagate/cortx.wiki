@@ -5,7 +5,7 @@ Triage members:
 ===============
 * [Justin Woo](https://github.com/justinzw) 
 * [Patrick Hession](https://github.com/hessio) 
-* [Venkataraman Padmanabhan / Venky](https://github.com/VenkyOS) 
+* [Venkataraman Padmanabhan](https://github.com/VenkyOS) 
 * [Saumya Sunder](https://github.com/Saumya-Sunder) 
 * [Mayur Gupta](https://github.com/TechWriter-Mayur)
 * [Mukul Malhotra (L2)](https://github.com/mukul-seagate11)
