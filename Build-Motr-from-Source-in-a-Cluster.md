@@ -199,3 +199,4 @@ This wiki provides information on how to build motr from source and then run a c
     sudo systemctl stop firewalld 
     sudo systemctl disable firewalld
     ```
+1. Make sure that selinux is disabled in `/etc/selinux/config` 
