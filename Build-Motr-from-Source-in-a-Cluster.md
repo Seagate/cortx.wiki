@@ -194,3 +194,8 @@ This wiki provides information on how to build motr from source and then run a c
 	                 #  - name: default
 	                 #    pools: [ the pool ]
 
+1. Disable the firewall on each node:
+    ```sh
+    sudo systemctl stop firewalld 
+    sudo systemctl disable firewalld
+    ```
