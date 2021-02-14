@@ -224,7 +224,9 @@ This wiki provides information on how to build motr from source and then run a c
             PermitRootLogin yes
             ```
     * On the main node:
+        ```sh
         ssh-copy-id -i ~/.ssh/foo root@<hostname of node or IP address>
+        ```
     * On ALL child nodes:
         ```sh
         sudo passwd -l root
