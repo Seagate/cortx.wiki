@@ -235,7 +235,7 @@ This wiki provides information on how to build motr from source and then run a c
             PasswordAuthentication no
             PermitROotLogin without-password
             ```
-1. Run the following commands on ALL ( main and child ) nodes:
+1. ### Run the following commands on ALL ( main and child ) nodes:
     ```sh
     sudo mkdir -p /var/motr
     for i in {0..9}; do
@@ -243,8 +243,20 @@ This wiki provides information on how to build motr from source and then run a c
         sudo losetup /dev/loop$i /var/motr/disk$i.img
     done
     ``` 
-
-
+1. ### Start the cluster:
+    ```sh
+    hctl bootstrap --mkfs ~/CDF.yaml
+    ```
+1. ### Run I/O test:
+    ```sh
+    /opt/seagate/cortx/hare/libexec/m0crate-io-conf >/tmp/m0crate-io.yaml
+    dd if=/dev/urandom of=/tmp/128M bs=1M count=128
+    sudo m0crate -S /tmp/m0crate-io.yaml
+    ```
+1. ### Stop the cluster:
+    ```sh
+    hctl shutdown
+    ```
 
 
 
