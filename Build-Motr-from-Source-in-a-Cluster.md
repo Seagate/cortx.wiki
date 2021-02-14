@@ -208,3 +208,46 @@ This wiki provides information on how to build motr from source and then run a c
 
 1. ### Make sure that selinux is disabled:
     * `vi /etc/selinux/config` and make sure that selinux is disabled
+
+1. ### Configure passwordless ssh:
+    * On the main node:
+        ```sh
+        ssh-keygen
+        ```
+    * On ALL child nodes:
+        ```sh
+        vi /etc/ssh/sshd_config
+        ```
+        * And make sure that the following parameters are set:
+            ```sh
+            PasswordAuthetication yes
+            PermitRootLogin yes
+            ```
+    * On the main node:
+        ssh-copy-id -i ~/.ssh/foo root@<hostname of node or IP address>
+    * On ALL child nodes:
+        ```sh
+        sudo passwd -l root
+        vi /etc/ssh/sshd_config
+        ```
+        * And set the following parameters:
+            ```sh
+            PasswordAuthentication no
+            PermitROotLogin without-password
+            ```
+1. Run the following commands on ALL ( main and child ) nodes:
+    ```sh
+    sudo mkdir -p /var/motr
+    for i in {0..9}; do
+        sudo dd if=/dev/zero of=/var/motr/disk$i.img bs=1M seek=9999 count=1
+        sudo losetup /dev/loop$i /var/motr/disk$i.img
+    done
+    ``` 
+
+
+
+
+
+
+
+
