@@ -260,7 +260,7 @@ This wiki provides information on how to build motr from source and then run a c
     hctl shutdown
     ```
 1. ### Tested by:
-
+Feb 10, 2021: Patrick Hession (patrick.hession@seagate.com) using CentOS 7.8.2003 on a Windows laptop running Windows Hyper-V.
 
 
 
