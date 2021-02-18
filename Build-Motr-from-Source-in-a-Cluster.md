@@ -259,6 +259,7 @@ This wiki provides information on how to build motr from source and then run a c
     ```sh
     hctl shutdown
     ```
+1. ### Tested by:
 
 
 
