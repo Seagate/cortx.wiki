@@ -24,7 +24,7 @@ The CORTX-Community can join the upcoming training using the provided invite or 
 |          |       |Deadlock detection|             |          |                     |                  |                    |
 |          |       |xcode| Nikita |             |          |                     |                  |                    |
 |          |       |            |             |          |                     |                  |                    |
-|06        |23-Feb-2021  |**Request handler, FOM** |Madhav, Nikita  | [Invite](https://seagate.webex.com/seagate/j.php?MTID=m9772560f9d2e9419dce7f9f5eff89645)| | |  | LNet, m0net, RPC, REQH flow training by Anatoliy|
+|06        |23-Feb-2021  |**Request handler, FOM** |Madhav, Nikita  | [INVITE](https://seagate.webex.com/seagate/j.php?MTID=m9772560f9d2e9419dce7f9f5eff89645)| | |  | LNet, m0net, RPC, REQH flow training by Anatoliy|
 |          |       |Queuing of IOs in motr?|             |          |                     |                  |                    |
 |          |       |Adding support to stop processing new IOs and keep adding them to queue. (queue non-volatile?)|    | |     ||   |
 |          |       |Types of FOM |             |          |                     |                  |                    |
