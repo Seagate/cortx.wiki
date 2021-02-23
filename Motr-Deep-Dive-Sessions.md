@@ -4,10 +4,10 @@ The CORTX-Community can join the upcoming training using the provided invite or 
 
 |Session   |Date   |Training Agenda  |Presenter    |Invite    |Presentation Link    |Recording Link    |Prep Material       |
 |----------|-------|-----------------|-------------|----------|---------------------|------------------|--------------------|
-|          |       |                 |             |          |                     |                  |CORTX Training      |
-|01        |04-Feb-2021 |**Motr Libraries** |Nikita    |          |Presentation         |Recording         |Motr libraris source code/headers|
+|          |       |                 |             |          |                     |                  |[CORTX Training](https://seagatetechnology.sharepoint.com/:f:/r/sites/gteamdrv1/tdrive1224/Training/CORTX%20Training?csf=1&web=1&e=5RaLve)      |
+|01        |04-Feb-2021 |**Motr Libraries** |Nikita    |          |[Presentation](https://github.com/Seagate/cortx-motr/blob/documentation/doc/lib/index.rst)     |[Recording](https://seagatetechnology.sharepoint.com/:v:/r/sites/gteamdrv1/tdrive1224/Training/CORTX%20Training/Motr%20Deep%20Dive%20Sessions%20-%20Feb%202021/Recording/Motr%20Deep%20Dive%20Session%20-%204-Feb-2021.mp4?csf=1&web=1&e=IH9tam)         |Motr libraris source code/headers|
 |          |       |            |             |          |                     |                  |                    |
-|02        |09-Feb-2021 |**DTM Design** |Anatoliy      |          |Presentation         |Recording         |                    |
+|02        |09-Feb-2021 |**DTM Design** |Anatoliy      |          |[Presentation](https://github.com/Seagate/cortx-motr/blob/documentation/doc/dev/dtm/dtm-hld.org)         |[Recording](https://seagatetechnology.sharepoint.com/:v:/r/sites/gteamdrv1/tdrive1224/Training/CORTX%20Training/Motr%20Deep%20Dive%20Sessions%20-%20Feb%202021/Recording/Motr%20Deep%20Dive%20Sessions-9-Feb-2021.mp4?csf=1&web=1&e=u9MUqI)         |                    |
 |          |       |Metadata DTM     |             |          |                     |                  |                    |
 |          |       |Data DTM         |             |          |                     |                  |                    |
 |          |       |Performance implication|             |          |                     |                  |                    |
@@ -15,16 +15,16 @@ The CORTX-Community can join the upcoming training using the provided invite or 
 |          |       |            |             |          |                     |                  |                    |
 |03        |11-Feb-2021  |NA         |NA           |NA        |NA       |NA      |Session cancelled due unavailability of the presenter|
 |          |       |            |             |          |                     |                  |                    |
-|04        |16-Feb-2021  |**State machines, ASTs, and localities** |Nikita | |Presentation  |Recording  | |
+|04        |16-Feb-2021  |**State machines, ASTs, and localities** |Nikita | |[Presentation](https://github.com/Seagate/cortx-motr/blob/documentation/doc/sm/index.rst)  |[Recording](https://seagatetechnology.sharepoint.com/:v:/r/sites/gteamdrv1/tdrive1224/Training/CORTX%20Training/Motr%20Deep%20Dive%20Sessions%20-%20Feb%202021/Recording/Motr%20Deep%20Dive%20Sessions-16-Feb-2021.mp4?csf=1&web=1&e=W82wDm)  | |
 |          |       |            |             |          |                     |                  |                    |
-|05        |18-Feb-2021  |**RPC and FOPs** |Madhav    |           |Presentation         |Recording         |                    |
+|05        |18-Feb-2021  |**RPC and FOPs** |Madhav    |           |Presentation         |[Recording](https://seagatetechnology.sharepoint.com/:v:/r/sites/gteamdrv1/tdrive1224/Training/CORTX%20Training/Motr%20Deep%20Dive%20Sessions%20-%20Feb%202021/Recording/Motr%20Deep%20Dive%20Sessions-18-Feb-21.mp4?csf=1&web=1&e=uiGoWn)         |                    |
 |          |       |Coalescing of RPC request|             |          |                     |                  |                    |
 |          |       |Possible improvements|             |          |                     |                  |                    |
 |          |       |Timeout and error handling|             |          |                     |                  |                    |
 |          |       |Deadlock detection|             |          |                     |                  |                    |
 |          |       |xcode| Nikita |             |          |                     |                  |                    |
 |          |       |            |             |          |                     |                  |                    |
-|06        |23-Feb-2021  |**Request handler, FOM** |Madhav, Nikita  | [INVITE](https://seagate.webex.com/seagate/j.php?MTID=m9772560f9d2e9419dce7f9f5eff89645)| | |  | LNet, m0net, RPC, REQH flow training by Anatoliy|
+|06        |23-Feb-2021  |**Request handler, FOM** |Madhav, Nikita  | [INVITE](https://seagate.webex.com/seagate/j.php?MTID=m9772560f9d2e9419dce7f9f5eff89645)| |   | [LNet, m0net, RPC, REQH flow training by Anatoliy](https://seagatetechnology.sharepoint.com/:v:/r/sites/gteamdrv1/tdrive1224/Shared%20Documents/Components/Motr/recordings%20of%20technical%20sessions%20by%20Anatoliy/lnet_m0net_rpc_reqhandler_flow-20200529%201105-1.mp4?csf=1&web=1&e=dzZ4jd)|
 |          |       |Queuing of IOs in motr?|             |          |                     |                  |                    |
 |          |       |Adding support to stop processing new IOs and keep adding them to queue. (queue non-volatile?)|    | |     ||   |
 |          |       |Types of FOM |             |          |                     |                  |                    |
