@@ -1,5 +1,3 @@
-# Motr Deep Dive Session
-
 This page is created for the CORTX Open Source community. This page provides information for all the upcoming trainings, CORTX-Community can join the upcoming training using the provided invite or view the recordings of previously recorded sessions.
 
 |Session   |Date   |Training Agenda  |Presenter    |Invite    |Presentation Link    |Recording Link    |Prep Material       |
