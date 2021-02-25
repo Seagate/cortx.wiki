@@ -27,22 +27,22 @@
 |Mini Provisioner S3Server |NA|[Mini Provisioner S3Server]()|
 |Provisioner Single Node VM Bootstrap |NA|[Provisioner Single Node VM Bootstrap]()|
 |Single VM Cortx HA mini Provisoner |NA|[Single VM Cortx HA mini Provisoner]()|
-|**Single VM Demo** | NA | NA |
+|**Single VM Demo** |           |        |
 |CORTX Provisioner Full Stack Deployment | NA | [CORTX Provisioner Full Stack Deployment]()|
 |CORTX HA Mini Provisioner All Components Start Services | NA | [CORTX HA Mini Provisioner All Components Start Services]()|
 |CORTX S3 IO Functional Operations | NA | [CORTX S3 IO Functional Operations]()|
 |CORTX CSM Functional Operations | NA | [CORTX CSM Functional Operations]()|
-|DevOps Component Deployment  | NA | NA |
+|**DevOps Component Deployment**  |           |           |
 |Single Node VM Deployment | NA | [Single Node VM Deployment Demo]()|
 |DevOps mini Provisioner Component CSM R2 Deployment | NA | [DevOps mini Provisioner Component CSM R2 Deployment]()|
 |DevOps mini Provisioner Component Motr - R2 Deployment | NA | [DevOps mini Provisioner Component Motr - R2 Deployment]()|
 |DevOps mini Provisioner Component S3 R2 Deployment | NA | [DevOps mini Provisioner Component S3 R2 Deployment]()|
 |DevOps Mini Provisioner Component CSM R2 Deployment | NA | [DevOps Mini Provisioner Component CSM R2 Deployment]()|
-
-
-
-
-
-DevOps mini Provisioner Component SSPL R2 Deployment
-
-
+|**HA Proxy Exploration**  |           |           |
+|HA Proxy Drain Mode | NA | [HA Proxy Drain Mode]()|
+|HA Proxy Dynamic Configuration Reload | NA | [HA Proxy Dynamic Configuration Reload]()|
+|HA Proxy Queue Mode | NA | [HA Proxy Queue Mode]()|
+|**Perf-Tools**  |           |           |
+|AutoPerf | [AutoPerf]() | [AutoPerf]()|
+|PerfLine | [PerfLine]() | [PerfLine]()|
+|PerfPro | [PerfPro]() | [PerfPro]()|
