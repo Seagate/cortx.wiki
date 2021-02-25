@@ -1,6 +1,6 @@
-|Demonstrations | PDF    |MP4  |
+|Demonstrations | Documents    |Videos  |
 |----------------|-----------------|-----------|
-|CORTX SW mocks POC |[CORTX SW mocks Presentation]()|[CORTX SW mocks Recording]()|
+|CORTX SW mocks POC |[PDF]()|[MP4]()|
 |SW Upgrade single-node disruptive |[SW Upgrade single-node disruptive Presentation]()|[SW Upgrade single-node disruptive Recording]()|
 |Labs - Puppet Demo |NA|[Labs - Puppet Demo]()|
 |Labs - Jenkins Satellite Demo |NA|[Labs - Jenkins Satellite Demo]()|
