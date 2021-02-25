@@ -1,48 +1,107 @@
-|Demonstrations | Documents    |Videos  |
-|----------------|-----------------|-----------|
-|CORTX SW mocks POC |[PDF]()|[MP4]()|
-|SW Upgrade single-node disruptive |[SW Upgrade single-node disruptive Presentation]()|[SW Upgrade single-node disruptive Recording]()|
-|Labs - Puppet Demo |NA|[Labs - Puppet Demo]()|
-|Labs - Jenkins Satellite Demo |NA|[Labs - Jenkins Satellite Demo]()|
-|Labs - EOS-SSC-Demo |NA|[Labs - EOS-SSC-Demo]()|
-|**Component Deployment Demo** |         |         |
-|Copy Object Demo |NA|[Copy Object Demo]()|
-|Demo for Local CORTX Component |NA|[Demo for Local CORTX Component]()|
-|Using Docket |NA|[Using Docket]()|
-|HARE 3 Node Provisioning Demo |NA|[HARE 3 Node Provisioning Demo]()|
-|DevOps Mini Provisioner |NA|[DevOps Mini Provisioner]()|
-|Component S3 |NA|[Graph Health View Demo]()|
-|Lib-fabric Ping Demo |NA|[Libfabric Ping Demo]()|
-|Mini-Provisioner-HARE |NA|[Mini-Provisioner-HARE]()|
-|Mini-Provisioner-Motr |NA|[Mini-Provisioner-Motr]()|
-|Mini-Provisioner-Motr-Sprint35 |NA|[Mini-Provisioner-Motr-Sprint35]()|
-|Mini-Provisioner-s3server |NA|[Mini-Provisioner-s3server]()|
-|Performance Scrum room |NA|[Performance Scrum room]()|
-|Cortx Mini Provisioner  |NA|[Cortx Mini Provisioner]()|
-|Full-Stack Deployment |NA|[Full-Stack Deployment]()|
-|Mini Provisioner CSM |NA|[Mini Provisioner CSM]()|
-|Mini Provisioner Foundation |NA|[Mini Provisioner Foundation]()|
-|Mini Provisioner Monitor |NA|[Mini Provisioner Monitor]()|
-|Mini Provisioner Motr |NA|[Mini Provisioner Motr]()|
-|Mini Provisioner S3Server |NA|[Mini Provisioner S3Server]()|
-|Provisioner Single Node VM Bootstrap |NA|[Provisioner Single Node VM Bootstrap]()|
-|Single VM Cortx HA mini Provisoner |NA|[Single VM Cortx HA mini Provisoner]()|
-|**Single VM Demo** |           |        |
-|CORTX Provisioner Full Stack Deployment | NA | [CORTX Provisioner Full Stack Deployment]()|
-|CORTX HA Mini Provisioner All Components Start Services | NA | [CORTX HA Mini Provisioner All Components Start Services]()|
-|CORTX S3 IO Functional Operations | NA | [CORTX S3 IO Functional Operations]()|
-|CORTX CSM Functional Operations | NA | [CORTX CSM Functional Operations]()|
-|**DevOps Component Deployment**  |           |           |
-|Single Node VM Deployment | NA | [Single Node VM Deployment Demo]()|
-|DevOps mini Provisioner Component CSM R2 Deployment | NA | [DevOps mini Provisioner Component CSM R2 Deployment]()|
-|DevOps mini Provisioner Component Motr - R2 Deployment | NA | [DevOps mini Provisioner Component Motr - R2 Deployment]()|
-|DevOps mini Provisioner Component S3 R2 Deployment | NA | [DevOps mini Provisioner Component S3 R2 Deployment]()|
-|DevOps Mini Provisioner Component CSM R2 Deployment | NA | [DevOps Mini Provisioner Component CSM R2 Deployment]()|
-|**HA Proxy Exploration**  |           |           |
-|HA Proxy Drain Mode | NA | [HA Proxy Drain Mode]()|
-|HA Proxy Dynamic Configuration Reload | NA | [HA Proxy Dynamic Configuration Reload]()|
-|HA Proxy Queue Mode | NA | [HA Proxy Queue Mode]()|
-|**Perf-Tools**  |           |           |
-|AutoPerf | [AutoPerf]() | [AutoPerf]()|
-|PerfLine | [PerfLine]() | [PerfLine]()|
-|PerfPro | [PerfPro]() | [PerfPro]()|
+| Demonstrations | Date | Documents | Videos |
+| --- | --- | --- | --- |
+| CORTX SW mocks POC |   | PDF | MP4 |
+| SW Upgrade single-node disruptive |   | PDF | MP4 |
+| Labs - Puppet Demo |   | NA | MP4 |
+| Labs - Jenkins Satellite Demo |   | NA | MP4 |
+| Labs - EOS-SSC-Demo |   | NA | MP4 |
+| **Component Deployment Demos** | 
+---
+
+ | 
+
+---
+
+ | 
+
+---
+
+ |
+| Copy Object Demo |   | NA | MP4 |
+| Demo for Local CORTX Component |   | NA | MP4 |
+| Using Docket |   | NA | MP4 |
+| HARE 3 Node Provisioning Demo |   | NA | MP4 |
+| DevOps Mini Provisioner |   | NA | MP4 |
+| Component S3 |   | NA | MP4 |
+| Lib-fabric Ping Demo |   | NA | MP4 |
+| Mini-Provisioner-HARE |   | NA | MP4 |
+| Mini-Provisioner-Motr |   | NA | MP4 |
+| Mini-Provisioner-Motr-Sprint35 |   | NA | MP4 |
+| Mini-Provisioner-s3server |   | NA | MP4 |
+| Performance Scrum room |   | NA | MP4 |
+| Cortx Mini Provisioner |   | NA | MP4 |
+| Full-Stack Deployment |   | NA | MP4 |
+| Mini Provisioner CSM |   | NA | MP4 |
+| Mini Provisioner Foundation |   | NA | MP4 |
+| Mini Provisioner Monitor |   | NA | MP4 |
+| Mini Provisioner Motr |   | NA | MP4 |
+| Mini Provisioner S3Server |   | NA | MP4 |
+| Provisioner Single Node VM Bootstrap |   | NA | MP4 |
+| Single VM Cortx HA mini Provisoner |   | NA | MP4 |
+| **Single VM Demo** | 
+
+---
+
+ | 
+
+---
+
+ | 
+
+---
+
+ |
+| CORTX Provisioner Full Stack Deployment |   | NA | MP4 |
+| CORTX HA Mini Provisioner All Components Start Services |   | NA | MP4 |
+| CORTX S3 IO Functional Operations |   | NA | MP4 |
+| CORTX CSM Functional Operations |   | NA | MP4 |
+| **DevOps Component Deployment** | 
+
+---
+
+ | 
+
+---
+
+ | 
+
+---
+
+ |
+| Single Node VM Deployment |   | NA | MP4 |
+| DevOps mini Provisioner Component CSM R2 Deployment |   | NA | MP4 |
+| DevOps mini Provisioner Component Motr - R2 Deployment |   | NA | MP4 |
+| DevOps mini Provisioner Component S3 R2 Deployment |   | NA | MP4 |
+| DevOps Mini Provisioner Component CSM R2 Deployment |   | NA | MP4 |
+| **HA Proxy Exploration** | 
+
+---
+
+ | 
+
+---
+
+ | 
+
+---
+
+ |
+| HA Proxy Drain Mode |   | NA | MP4 |
+| HA Proxy Dynamic Configuration Reload |   | NA | MP4 |
+| HA Proxy Queue Mode |   | NA | MP4 |
+| **Perf-Tools** | 
+
+---
+
+ | 
+
+---
+
+ | 
+
+---
+
+ |
+| AutoPerf |   | PDF | MP4 |
+| PerfLine |   | PDF | MP4 |
+| PerfPro |   | PDF | MP4 |
