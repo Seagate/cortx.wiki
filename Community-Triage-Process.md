@@ -5,7 +5,6 @@ Triage members:
 ===============
 * [Justin Woo](https://github.com/justinzw) 
 * [Patrick Hession](https://github.com/hessio) 
-* [Venky Padmanabhan](https://github.com/VenkyOS) 
 * [Saumya Sunder](https://github.com/Saumya-Sunder) 
 * [Mayur Gupta](https://github.com/TechWriter-Mayur)
 * [Mukul Malhotra (L2)](https://github.com/mukul-seagate11)
@@ -31,8 +30,8 @@ Distribution of responsibilities:
 ==
 | Repo | Responsibility|
 | ----------- | ----------- |
-| main | Justin + Saumya (Venky for VM/OVA issues) |
-| motr + s3server | Patrick + Venky |
+| main | Justin + Saumya |
+| motr + s3server | Patrick + Justin |
 | prvsnr + management-portal + manager + monitor + experiments | Justin + Mayur  |
 | ha + hare + utils + posix | Patrick + Mayur  |
 
