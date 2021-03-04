@@ -1,8 +1,9 @@
-Thank you for participating in the CORTX Hackathon. 
+Thank you for participating in the CORTX Hackathon!  If you have made it this far. Congratulations! All you need to do is submit your integration for judging.
 
-If you have made it this far. Congratulations! All you need to do is submit your integration for judging. 
+**Step 1:** You'll need one of your team members to have a [Github account](https://docs.github.com/en/github/getting-started-with-github/signing-up-for-a-new-github-account). Sign up for one if you have not already done so.
 
-You'll need one of your team members to have a \[Github account\](https://docs.github.com/en/github/getting-started-with-github/signing-up-for-a-new-github-account) to complete these steps.
+Step 2.
+
 
 Each submission should have
 
