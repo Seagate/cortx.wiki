@@ -2,6 +2,8 @@ Thank you for participating in the CORTX Hackathon! 
 
 If you have made it this far. Congratulations! All you need to do is submit your integration for judging.
 
+_**Here is a good example[ ]**_
+
 ### Here are the submission instructions:
 
 **Step 1:** You'll need one of your team members to have a [Github account](https://docs.github.com/en/github/getting-started-with-github/signing-up-for-a-new-github-account). Sign up for one if you have not already done so.
@@ -12,7 +14,7 @@ If you have made it this far. Congratulations! All you need to do is submit your
 
 In that integration page you will need
 
-*   [ ] An explanation on **what your integration** is and **why it is important/useful**.
+*   [ ] A write up. It should briefly define the **intention behind the integration and what it does**.  Clear, accessible and easily reproducible directions. Include expected outputs, and possibly common errors and what they mean and any helpful screenshots.
 *   [ ] **Instructions** on how to replicate the integration.
 *   [ ] A **video** accompanying and repeating the instructions.
 
