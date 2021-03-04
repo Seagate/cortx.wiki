@@ -6,7 +6,7 @@ If you have made it this far. Congratulations! All you need to do is submit your
 
 **Step 1:** You'll need one of your team members to have a [Github account](https://docs.github.com/en/github/getting-started-with-github/signing-up-for-a-new-github-account). Sign up for one if you have not already done so.
 
-**Step 2.** [Fork](https://docs.github.com/en/github/getting-started-with-github/fork-a-repo) the (CORTX repository)\[https://github.com/Seagate/cortx] so that you can make a pull request.
+**Step 2.** [Fork](https://docs.github.com/en/github/getting-started-with-github/fork-a-repo) the [CORTX repository](https://github.com/Seagate/cortx) so that you can make a pull request.
 
 **Step 3** In that fork make a [Markdown file](https://guides.github.com/features/mastering-markdown/) that explains your integration.
 
