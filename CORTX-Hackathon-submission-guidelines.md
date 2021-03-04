@@ -18,7 +18,7 @@ In that integration page you will need
 *   [ ] **Instructions** on how to replicate the integration.
 *   [ ] A **video** accompanying and repeating the instructions. This video should include an explanation of the integration use case - why/how it is useful or impactful in addition to demonstrating how to set up and run the integration. Include tips on how to know if things are successful or have failed.
 
-**Step 4:** Add a link to your newly created integration page to the top-level integration page[Link TBD]
+**Step 4:** Add a link to your newly created integration page to the (top-level integration page)[https://github.com/Seagate/cortx/blob/main/doc/integrations/README.rst]
 
 **Step 5:** Add the a link to the pull request of your submission on (Devpost)[Link TBD].  
 
