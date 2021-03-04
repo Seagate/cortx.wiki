@@ -16,7 +16,7 @@ In that integration page you will need
 
 *   [ ] **A write up** that briefly define the **intention behind the integration and what it does**. Also clear, accessible and easily reproducible directions. Include expected outputs, and possibly common errors and what they mean and any helpful screenshots.
 *   [ ] **Instructions** on how to replicate the integration.
-*   [ ] A **video** accompanying and repeating the instructions.
+*   [ ] A **video** accompanying and repeating the instructions. This video should include an explanation of the integration use case - why/how it is useful or impactful in addition to demonstrating how to set up and run the integration. Include tips on how to know if things are successful or have failed.
 
 **Step 4:** Add a link to your newly created integration page to the top-level integration page[Link TBD]
 
