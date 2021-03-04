@@ -14,9 +14,11 @@ In that integration page you will need
 
 *   [ ] An explanation on **what your integration** is and **why it is important/useful**.
 *   [ ] **Instructions** on how to replicate the integration.
-*   [ ] A **video** explaining your integration and demonstrating it.
+*   [ ] A **video** accompanying and repeating the instructions.
 
-**Step 4:** Add the a link to the pull request of your submission on (Devpost)[Link TBD].  
+**Step 4:** Add a link to your newly created integration page to the top-level integration page[Link TBD]
+
+**Step 5:** Add the a link to the pull request of your submission on (Devpost)[Link TBD].  
 
 Tips:
 
