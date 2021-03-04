@@ -16,7 +16,7 @@ In that integration page you will need
 *   [ ] **Instructions** on how to replicate the integration.
 *   [ ] A **video** explaining your integration and demonstrating it.
 
-** Step 4:** Add the a link to the pull request to your submission on Devpost.  
+**Step 4:** Add the a link to the pull request to your submission on Devpost.  
 
 Tips:
 
