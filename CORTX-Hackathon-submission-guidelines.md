@@ -8,7 +8,7 @@ If you have made it this far. Congratulations! All you need to do is submit your
 
 **Step 2:** [Fork](https://docs.github.com/en/github/getting-started-with-github/fork-a-repo) the [CORTX repository](https://github.com/Seagate/cortx) so that you can make a [pull request](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/about-pull-requests).
 
-**Step 3**: In that fork make a [Markdown file](https://guides.github.com/features/mastering-markdown/) that explains your integration.
+**Step 3:** In that fork make a [Markdown file](https://guides.github.com/features/mastering-markdown/) that explains your integration in the [integrations folder](https://github.com/Seagate/cortx/tree/main/doc/integrations)
 
 In that integration page you will need
 
@@ -16,9 +16,10 @@ In that integration page you will need
 *   [ ] **Instructions** on how to replicate the integration.
 *   [ ] A **video** explaining your integration and demonstrating it.
 
-#### Step 4: Add the a link to the pull request to your submission on Devpost.  
+** Step 4:** Add the a link to the pull request to your submission on Devpost.  
 
 Tips:
 
 *   _The judges or other participants should be able to replicate your integration on their system using your instructions_
 *   _Include screenshots in your instructions of the system/platform you are integrating CORTX with_
+*   _Look at other integrations in the [integration folder](https://github.com/Seagate/cortx/tree/main/doc/integrations) for example submissions by previous participants_
