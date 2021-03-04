@@ -14,7 +14,7 @@ _**Here is a good example[ ]**_
 
 In that integration page you will need
 
-*   [ ] A write up. It should briefly define the **intention behind the integration and what it does**.  Clear, accessible and easily reproducible directions. Include expected outputs, and possibly common errors and what they mean and any helpful screenshots.
+*   [ ] **A write up** that briefly define the **intention behind the integration and what it does**. Also clear, accessible and easily reproducible directions. Include expected outputs, and possibly common errors and what they mean and any helpful screenshots.
 *   [ ] **Instructions** on how to replicate the integration.
 *   [ ] A **video** accompanying and repeating the instructions.
 
