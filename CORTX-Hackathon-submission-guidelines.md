@@ -2,7 +2,7 @@ Thank you for participating in the CORTX Hackathon! 
 
 If you have made it this far. Congratulations! All you need to do is submit your integration for judging.
 
-_**Here is a [good example](https://github.com/Seagate/cortx/blob/main/doc/integrations/fhir.md )**_
+_**Here is a [good example.](https://github.com/Seagate/cortx/blob/main/doc/integrations/fhir.md )**_
 
 ### Here are the submission instructions:
 
@@ -14,12 +14,16 @@ _**Here is a [good example](https://github.com/Seagate/cortx/blob/main/doc/integ
 
 In that integration page you will need
 
-*   [ ] **A write up** that briefly define the **intention behind the integration and what it does**. Also clear, accessible and easily reproducible directions. Include expected outputs, and possibly common errors and what they mean and any helpful screenshots.
-*   [ ] **Instructions** on how to replicate the integration.
-*   [ ] A **video** accompanying and repeating the instructions. 
-* This video should include an explanation of the integration use case - why/how it is useful or impactful in addition to demonstrating how to set up and run the integration. 
-* Directions should be easily understood, concise, and contain relevant visuals, and easily reproduced
-* Include tips on how to know if things are successful or have failed.
+*   [ ] **A write up** that includes: 
+> * The intention behind the integration and what it does.
+> * Installation directions that are clear, accessible, and easily reproducible.
+> * Expected outputs, and possibly common errors and what they mean.
+> * Screenshots.
+
+*   [ ] A **video** which includes: 
+> * An explanation of the integration use case - why/how it is useful or impactful in addition to demonstrating how to set up and run the integration.
+> * Directions on how to install the integration should be easily understood, concise, and contain relevant visuals, and easily reproduced.
+> * Tips on how to know if things are successful or have failed.
 
 **Step 4:** Add a link to your newly created integration page to the (top-level integration page)[https://github.com/Seagate/cortx/blob/main/doc/integrations/README.rst]
 
