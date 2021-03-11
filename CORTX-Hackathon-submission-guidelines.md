@@ -2,7 +2,7 @@ Thank you for participating in the CORTX Hackathon! 
 
 If you have made it this far. Congratulations! All you need to do is submit your integration for judging.
 
-_**Here is a good example[ ]**_
+_**Here is a [good example](https://github.com/Seagate/cortx/blob/main/doc/integrations/fhir.md )**_
 
 ### Here are the submission instructions:
 
