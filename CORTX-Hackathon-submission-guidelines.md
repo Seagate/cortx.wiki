@@ -20,7 +20,7 @@ In that integration page you will need
 
 **Step 4:** Add a link to your newly created integration page to the (top-level integration page)[https://github.com/Seagate/cortx/blob/main/doc/integrations/README.rst]
 
-**Step 5:** Add the a link to the pull request of your submission on (Devpost)[Link TBD].  
+**Step 5:** Add the a link to the pull request of your submission on (Devpost)[https://devpost.com/].  
 
 Tips:
 
