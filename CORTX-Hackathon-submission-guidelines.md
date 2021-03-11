@@ -10,13 +10,16 @@ _**Here is a [good example](https://github.com/Seagate/cortx/blob/main/doc/integ
 
 **Step 2:** [Fork](https://docs.github.com/en/github/getting-started-with-github/fork-a-repo) the [CORTX repository](https://github.com/Seagate/cortx) so that you can make a [pull request](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/about-pull-requests).
 
-**Step 3:** In that fork make a [Markdown file](https://guides.github.com/features/mastering-markdown/) that explains your integration in the [integrations folder](https://github.com/Seagate/cortx/tree/main/doc/integrations)
+**Step 3:** In that fork create a [.md Markdown file](https://guides.github.com/features/mastering-markdown/) that explains your integration in the [integrations folder](https://github.com/Seagate/cortx/tree/main/doc/integrations)
 
 In that integration page you will need
 
 *   [ ] **A write up** that briefly define the **intention behind the integration and what it does**. Also clear, accessible and easily reproducible directions. Include expected outputs, and possibly common errors and what they mean and any helpful screenshots.
 *   [ ] **Instructions** on how to replicate the integration.
-*   [ ] A **video** accompanying and repeating the instructions. This video should include an explanation of the integration use case - why/how it is useful or impactful in addition to demonstrating how to set up and run the integration. Include tips on how to know if things are successful or have failed.
+*   [ ] A **video** accompanying and repeating the instructions. 
+* This video should include an explanation of the integration use case - why/how it is useful or impactful in addition to demonstrating how to set up and run the integration. 
+* Directions should be easily understood, concise, and contain relevant visuals, and easily reproduced
+* Include tips on how to know if things are successful or have failed.
 
 **Step 4:** Add a link to your newly created integration page to the (top-level integration page)[https://github.com/Seagate/cortx/blob/main/doc/integrations/README.rst]
 
