@@ -28,9 +28,3 @@ In that integration page you will need
 **Step 4:** Add a link to your newly created integration page to the [top-level integration page](https://github.com/Seagate/cortx/blob/main/doc/integrations/README.rst)
 
 **Step 5:** Add the a link to the pull request of your submission on [Devpost.](https://devpost.com/)  
-
-Tips:
-
-*   _The judges or other participants should be able to replicate your integration on their system using your instructions_
-*   _Include screenshots in your instructions of the system/platform you are integrating CORTX with_
-*   _Look at other integrations in the [integration folder](https://github.com/Seagate/cortx/tree/main/doc/integrations) for example submissions by previous participants_
