@@ -47,18 +47,22 @@ Thanks for your interest! For this challenge, please note that showing how to in
 
 The VM does not survive a reboot—what should I do?
 First, you’ll need to set up a fresh install. The VM needs to be shut down following this procedure- shutting it down without following the procedure is a common cause of this problem. If you ran into this problem despite following the shutdown procedure, please let us know, or if this happens more than once. If you can capture any error messages you see, please provide them as it may help us diagnose the problem and help others avoid it in the future.
-The VM crashed unexpectedly—what should I do?
-Sorry to hear that.  Please try to reboot and your system should be up and running again (if not, you may need to start over with a fresh install).  If you encounter any problems after a reboot, let us know if you see any error messages, and be sure to let us know about the the state of the workload during or just prior to the crash, e.g.: were there a lot of deletes, or was it a quiescent system, or was there a mix of read and writes of large objects (etc)?  If you crashed during a large set of deletes, that might be a workload to try to avoid in the future.  You also want to ensure you are following the prerequisite environment for running a VM which is at least 4 CPU cores, at least 8 GB of RAM, and at least 120 GB of local storage. You can read more about this here.
 
-My CORTX virtual machine isn’t connecting to the internet. / All my NICs are disconnected from the internet. How can I fix this?
-The first step is to enter `sudo nmtui` 
-2. Your next step is to click on "Edit a connection" -> Select on all connections -> Navigate to "Automatically Connect" -> Press the space bar to select this -> Select OK and Quit until you get back to your terminal.
+**The VM crashed unexpectedly—what should I do?**
+* Sorry to hear that.  Please try to reboot and your system should be up and running again (if not, you may need to start over with a fresh install).  If you encounter any problems after a reboot, let us know if you see any error messages, and be sure to let us know about the the state of the workload during or just prior to the crash, e.g.: were there a lot of deletes, or was it a quiescent system, or was there a mix of read and writes of large objects (etc)?  If you crashed during a large set of deletes, that might be a workload to try to avoid in the future.  You also want to ensure you are following the prerequisite environment for running a VM which is at least 4 CPU cores, at least 8 GB of RAM, and at least 120 GB of local storage. You can read more about this [here.](https://github.com/Seagate/cortx/blob/main/doc/CORTX_on_Open_Virtual_Appliance.rst)
+
+**My CORTX virtual machine isn’t connecting to the internet. / All my NICs are disconnected from the internet. How can I fix this?**
+
+1.  The first step is to enter `sudo nmtui` 
+
+2.  Your next step is to click on "Edit a connection" -> Select on all connections -> Navigate to "Automatically Connect" -> Press the space bar to select this -> Select OK and Quit until you get back to your terminal.
 Lastly, you will need to reboot the VM. You can do this by entering:  `sudo reboot now`
-How do I get root access?
-At the terminal, enter `su - root` followed by your password.  Make sure to use CentOS 7.7.1908 to reduce errors.
 
-Where can I find more resources?
-First, check the “Resources” tab of Devpost. If what you’re looking for is not there, please reference our GitHub repositories. You can access several guides from the top-level README, including an API guide, installation guide, configuration guide, and more. You can also talk to us directly in our Slack! You should receive an invitation to it, but if you’d like a direct link, you can join it by clicking here.
+**How do I get root access?**
+* At the terminal, enter `su - root` followed by your password.  Make sure to use CentOS 7.7.1908 to reduce errors.
+
+**Where can I find more resources?**
+* First, check the “Resources” tab of Devpost. If what you’re looking for is not there, please reference our GitHub repositories. You can access several guides from the top-level README, including an API guide, installation guide, configuration guide, and more. You can also talk to us directly in our Slack! You should receive an invitation to it, but if you’d like a direct link, you can join it by clicking here.
 
 
 
