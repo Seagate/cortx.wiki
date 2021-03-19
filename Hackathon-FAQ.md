@@ -1,5 +1,3 @@
-# Hackathon FAQ
-
 **What is special about CORTX, compared to other object storage systems?**  
 **Why has Seagate developed an object storage system?**
 
@@ -16,41 +14,42 @@
 *   A great integration will demonstrate moving, storing, and/or activating data at scale, and include all the requested submission elements, including a pull request on Github, easy to follow documentation/instructions, and a concept and demo video. The wider an integration reaches – the more useful it is across a variety of data workloads and domains- the better!
 *   Unsure what to build or looking for inspiration? Here’s a non-exhaustive list of integrations we would love to see:
 
-<table><tbody><tr><td>Elasticsearch&nbsp;</td><td>Search &amp; Analytics</td></tr><tr><td>pyTorch&nbsp;</td><td>Machine Learning</td></tr><tr><td>Apache Kafka&nbsp;</td><td>Stream Processing</td></tr><tr><td>Apache&nbsp;</td><td>Spark Analytics</td></tr><tr><td>IPFS&nbsp;</td><td>P2P File Share</td></tr><tr><td>Presto</td><td>Query Engine</td></tr><tr><td>Greenplum</td><td>Analytics</td></tr><tr><td>Restic&nbsp;</td><td>Backup</td></tr><tr><td>VXG&nbsp;</td><td>VSaaS</td></tr><tr><td>dataobi&nbsp;</td><td>Data Migration</td></tr><tr><td>Grafana&nbsp;</td><td>Dashboard</td></tr><tr><td>H2O.ai&nbsp;</td><td>Machine Learning</td></tr><tr><td>Traefik&nbsp;</td><td>Reverse Proxy / Load Balancer</td></tr><tr><td>Alexa&nbsp;</td><td>Voice</td></tr><tr><td>IOR&nbsp;</td><td>HPC Benchmark</td></tr><tr><td>Humio&nbsp;</td><td>Log management</td></tr><tr><td>Video Loft</td><td>&nbsp;VsaaS</td></tr><tr><td>Tensorflow&nbsp;</td><td>Machine Learning</td></tr><tr><td>Prometheus&nbsp;</td><td>Monitoring</td></tr><tr><td>FIO&nbsp;</td><td>Benchmark</td></tr></tbody></table>
+<table><tbody><tr><td><a href="https://www.elastic.co/elasticsearch/service">Elasticsearch&nbsp;</a></td><td>Search &amp; Analytics</td></tr><tr><td><a href="https://pytorch.org/">pyTorch&nbsp;</a></td><td>Machine Learning</td></tr><tr><td><a href="http://kafka.apache.org/">Apache Kafka</a>&nbsp;</td><td>Stream Processing</td></tr><tr><td><a href="https://spark.apache.org/">Apache Spark</a></td><td>Spark Analytics</td></tr><tr><td><a href="https://ipfs.io/">IPFS&nbsp;</a></td><td>P2P File Share</td></tr><tr><td><a href="https://prestodb.io/">Presto</a></td><td>Query Engine</td></tr><tr><td><a href="https://greenplum.org/">Greenplum</a></td><td>Analytics</td></tr><tr><td><a href="https://greenplum.org/">Restic&nbsp;</a></td><td>Backup</td></tr><tr><td><a href="https://www.videoexpertsgroup.com/">VXG&nbsp;</a></td><td>VSaaS</td></tr><tr><td><a href="https://datadobi.com/migrate/">dataobi&nbsp;</a></td><td>Data Migration</td></tr><tr><td><a href="https://grafana.com/">Grafana&nbsp;</a></td><td>Dashboard</td></tr><tr><td><a href="https://www.h2o.ai/">H2O.ai&nbsp;</a></td><td>Machine Learning</td></tr><tr><td><a href="https://traefik.io/traefik/">Traefik&nbsp;</a></td><td>Reverse Proxy / Load Balancer</td></tr><tr><td><a href="https://developer.amazon.com/en-US/alexa/devices/alexa-built-in">Alexa&nbsp;</a></td><td>Voice</td></tr><tr><td><a href="https://github.com/hpc/ior">IOR&nbsp;</a></td><td>HPC Benchmark</td></tr><tr><td><a href="https://www.humio.com/">Humio&nbsp;</a></td><td>Log management</td></tr><tr><td><a href="https://videoloft.com/">Video Loft</a></td><td>&nbsp;VsaaS</td></tr><tr><td><a href="https://www.tensorflow.org/">Tensorflow&nbsp;</a></td><td>Machine Learning</td></tr><tr><td><a href="https://prometheus.io/">Prometheus&nbsp;</a></td><td>Monitoring</td></tr><tr><td><a href="https://github.com/axboe/fio">FIO&nbsp;</a></td><td>Benchmark</td></tr></tbody></table>
 
 **I am a Python Developer, can I participate? / Is there a Python library for CORTX?**
 
 *   Yes! CORTX is S3 compatible, so you can program to the standard S3 interface. There are many Python libraries available for S3, including boto3, which is among the most popular.
 
-\*\*I am a Go Developer, can I participate? \*\*
+**I am a Go Developer, can I participate?** 
 
-*   Yes! You can find links to CORTX Go Bindings here.
+*   Yes! You can find links to CORTX Go Bindings [here](https://github.com/Seagate/cortx-motr/tree/main/bindings/go).
 
-\*\*Is CORTX S3 compatible? \*\*
+**Is CORTX S3 compatible?** 
 
-*   Yes, CORTX is S3 compatible! The specific CORTX S3 compatibility is listed here.
+*   Yes, CORTX is S3 compatible! The specific CORTX S3 compatibility is listed [here](https://github.com/Seagate/cortx-s3server/blob/main/docs/s3-supported-api.md).
 
 **I’m interested in building an integration directly with Motr, but I’m finding the Motr interface a bit challenging. What can I do?**
 
 We’re thrilled you’re interested in integrating directly with Motr! It’s a bit more challenging but potentially more rewarding as it contains a more powerful set of functionalities including some key-value functions which we believe are key to unlocking and activating the rich potential of data.
 
-Some resources that might be useful to help understand the Motr interface:  
-The Motr Developer guide  
-The Motr API specification  
-An alternative higher-level interface to Motr can be found in our Maestro repo  
-A collection of example Motr client applications  
-An example Motr application using the key-value functions  
-A slightly simpler version of the Motr interface written in Go
+Some resources that might be useful to help understand the Motr interface:
+
+*   [The Motr Developer guide](https://github.com/Seagate/cortx-motr/blob/main/doc/motr-developer-guide.md)
+*   [The Motr API specification](https://github.com/Seagate/cortx-motr/blob/main/motr/client.h)
+*   An alternative higher-level interface to Motr can be found in our [Maestro repo](https://github.com/Seagate/cortx-mio)
+*   A collection of example [Motr client applications](https://github.com/Seagate/cortx-motr-apps)
+*   An example Motr application using the [key-value functions](https://github.com/Seagate/cortx-motr/blob/main/doc/motr-developer-guide.md)
+*   A slightly simpler version of the [Motr interface written in Go](https://github.com/Seagate/cortx-motr/tree/main/bindings/go)
 
 **How can I install CORTX on my own pc/server (not a VM)?**
 
-*   We’re excited that you want to run CORTX on bare metal. Running CORTX natively requires CentOS 7.7.1908. If you would like to attempt this, please see these instructions. However, this is still in progress and it is currently unsupported. It is highly recommended that you either use Cloudshare, or, if you are trying to earn those extra points for standing up your own instance of CORTX, to install and run the VM image we have provided. You can do so by going here and following these instructions.
+*   We’re excited that you want to run CORTX on bare metal. Running CORTX natively requires CentOS 7.7.1908. If you would like to attempt this, please see [these instructions](https://github.com/Seagate/cortx/blob/main/doc/scaleout/README.rst). However, this is still in progress and it is currently unsupported. It is highly recommended that you either use Cloudshare, or, if you are trying to earn those extra points for standing up your own instance of CORTX, to install and run the VM image we have provided. You can do so by going here and following [these instructions](https://github.com/Seagate/cortx/blob/main/doc/CORTX_on_Open_Virtual_Appliance.rst).
 *   If you do decide to stand up you own instance of CORTX, whether natively or via the provided VM image, please let us know if you run into any trouble. CORTX is an ever-evolving project, meant to work across as many systems as possible, so we are very interested in hearing about and learning from your experience.
 
-**s**
+**How can I create a ‘CORTX cluster’ (multiple servers or multiple VMs) to provide at-scale integrations?** 
 
 *   Thanks for your interest! For this challenge, please note that showing how to integrate CORTX with complementary technologies can be just as clearly demonstrated using a single node CORTX as it can be with a multi-node CORTX.
-*   We are currently working on improving our documentation and support, including for more ambitious projects like running CORTX at scale, so we do not recommend attempting to set up a CORTX cluster for this challenge. However, if you’d like to build at-scale integrations, you can do so by using Motr, the underlying object store. It can be run at scale using these [instructions.](https://github.com/Seagate/cortx-motr/wiki/Build-Motr-from-Source-in-a-Cluster).
+*   We are currently working on improving our documentation and support, including for more ambitious projects like running CORTX at scale, so we do not recommend attempting to set up a CORTX cluster for this challenge. However, if you’d like to build at-scale integrations, you can do so by using Motr, the underlying object store. It can be run at scale using these [instructions.](https://github.com/Seagate/cortx-motr/wiki/Build-Motr-from-Source-in-a-Cluster)
 
 **The VM does not survive a reboot—what should I do?**
 
