@@ -1,7 +1,7 @@
 
 | Session | Date | Presenter | Invite | 
 | ------ | ------ | ------ | ------ |
-| SAGE CORTX Cluster | April 1, 2021 | Sai Narasimhamurthy, Andriy Tkachuk, and Ganesan Umanesan |     |
+| SAGE CORTX Cluster | April 7, 2021 | Sai Narasimhamurthy, Andriy Tkachuk, and Ganesan Umanesan |     |
 | Parallel in time and object storage with CORTX | May 6, 2021 | Dr. Debasmita Samaddar |   |
 | Demonstration of Installation, Configuration, and managing the Motr clusters | June 3, 2021 | Patrick Hession and Andriy Tkachuk |   |
 
