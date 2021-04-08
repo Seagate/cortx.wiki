@@ -1,4 +1,3 @@
-## Upcoming Events
 
 This page provides information on the upcoming events for the CORTX community.
 
@@ -13,4 +12,4 @@ To know more about the previously recorded CORTX events refer:
 - For the Monthly Architecture meetings, see [CORTX Monthly Meet an Architect](https://github.com/Seagate/cortx/blob/main/doc/meetings/README.rst)
 - For the Demonstration recordings, see [Demonstrations](https://github.com/Seagate/cortx/wiki/Demonstrations) 
 - For the Motr Deep Dive Sessions, see [Motr Deep Dive Sessions](https://github.com/Seagate/cortx-motr/wiki/Motr-Deep-Dive-Sessions)
-- For the Hackathons, see [Hackathon](https://github.com/Seagate/cortx/wiki/Hackathon-FAQ)
+- For the Hackathons, see [Hackathon](https://github.com/Seagate/cortx/blob/main/doc/CORTX_Hackathon.rst)
