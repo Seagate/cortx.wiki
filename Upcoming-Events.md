@@ -3,9 +3,10 @@ This page provides information on the upcoming events for the CORTX community.
 
 | Session | Date | Presenter | Invite | 
 | ------ | ------ | ------ | ------ |
-| SAGE CORTX Cluster | April 7, 2021 | Sai Narasimhamurthy, Andriy Tkachuk, and Ganesan Umanesan | [Invite](https://seagate.webex.com/meet/sai.narasimhamurthy)     |
+| ADDB Tools | April 15, 2021 | Maxim Malezhin | [Invite](https://github.com/Seagate/cortx/blob/main/doc/meetings/Motr%20Deep%20Dive%20Sessions.ics)     |
 | Parallel in time and object storage with CORTX | May 6, 2021 | Dr. Debasmita Samaddar |   |
 | Demonstration of Installation, Configuration, and managing the Motr clusters | June 3, 2021 | Patrick Hession and Andriy Tkachuk |   |
+| CORTX: An Object Storage Platform for the Data Intensive era | | Dr. Nikita Danilov | |
 
 
 To know more about the previously recorded CORTX events refer:
