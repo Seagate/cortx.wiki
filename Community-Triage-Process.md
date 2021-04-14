@@ -26,6 +26,15 @@ Process For Each Item Found:
 3. Document it (if needed) to help the community not run into the same issue in the future
 4. Post a daily status (excluding weekends, holidays, PTO) in the [Slack cortx-community-triage channel](https://cortxcommunity.slack.com/archives/C01GTK6PHLG) (even if no issues were seen).
 
+Best Practices
+==
+1. If a small issue is reported (e.g. a typo), then here is a nice way to reply to that:
+    1. Thanks so much for reporting that!  I went ahead and fixed that in this PR (provide link).  In the future, feel free to report errors as you've done here but also please feel free to go ahead and submit your own PR.  We love getting community contributions and this way you'll get credit as a community contributor.
+2. If someone expresses difficulty with some sort of concept and we are surprised that they are experiencing that difficulty, then here is the best way to reply to that:
+    1. This is a great opportunity for us to learn about gaps that we have in our documentation.  Try not to be accidentally insulting by saying something like, "Wow, that's easy.  I'm surprised you're struggling with that."  Instead, just explain what they are missing factually and in a straight-forward way and ask a few questions to try to understand where they got stuck.  Thank them for helping us find gaps in our documentation.  Remember that everyone reporting a problem is doing us a giant favor since most people find a problem and just leave the community.  Make sure to let them know that we appreciate their feedback.
+3. If someone complains about something, even if we disagree with them, then here is the best way to reply to that:
+    1. Thanks for the feedback.  We will keep it in mind as we move forward.
+
 Distribution of responsibilities: 
 ==
 | Repo | Responsibility|
