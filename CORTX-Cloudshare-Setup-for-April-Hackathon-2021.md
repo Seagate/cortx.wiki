@@ -9,7 +9,7 @@ In this walkthrough we will show you
 # How to Setup your CORTX instance.
 
 1.  Click the link in the e-mail to “access your self-paced class”
-2.  Once you log in you should see your Virtual Machines booting up. (Wait for all the machines to be 100% before proceeding on.)
+2.  Once you log in you should see your Virtual Machines booting up. _Wait for all the machines to be 100% before proceeding on._
 
 ### Setup CORTX server
 
