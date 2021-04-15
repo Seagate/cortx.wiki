@@ -3,7 +3,7 @@ Here are instructions on how to setup your CORTX server in Cloudshare for the ha
 In this walkthrough we will show you
 
 *   **How to Setup your CORTX instance**
-*   **How to read and write data to your CORTX instance**
+*   [**How to read and write data to your CORTX instance**](https://github.com/Seagate/cortx/wiki/CORTX-Cloudshare-Setup-for-April-Hackathon-2021#how-to-setup-your-cortx-instance)
 *   **How to Create new S3 accounts.**
 
 # How to Setup your CORTX instance.
