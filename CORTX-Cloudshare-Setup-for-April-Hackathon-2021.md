@@ -56,8 +56,6 @@ Select Amazon S3 as the connection type and add the Server URL, Access Key ID an
 
 ![](https://user-images.githubusercontent.com/950172/114912884-63081100-9dd5-11eb-87f0-49dea44ffb93.png)
 
-Page Break 
-
 # **How to Add new S3 accounts** 
 
 Open the Windows Server 2019 Standard Machine in cloudshare. 
