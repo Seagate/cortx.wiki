@@ -46,9 +46,9 @@ You can use this example (already setup on your server) to  
 
 Server URL: From earlier instructions 
 
-Access Key: AKIAtEpiGWUcQIelPRlD1Pi6xQ 
+Access Key: `AKIAtEpiGWUcQIelPRlD1Pi6xQ` 
 
-Secret Key: YNV6xS8lXnCTGSy1x2vGkmGnmdJbZSapNXaSaRhK 
+Secret Key: `YNV6xS8lXnCTGSy1x2vGkmGnmdJbZSapNXaSaRhK` 
 
 For example, in Cyberduck -> Open connection 
 
