@@ -3,8 +3,8 @@ Here are instructions on how to setup your CORTX server in Cloudshare for the ha
 In this walkthrough we will show you
 
 *   **How to Setup your CORTX instance**
-*   **Get access information to your CORTX Server**
-*   **Create new S3 accounts.**
+*   **How to read and write data to your CORTX instance**
+*   **How to Create new S3 accounts.**
 
 # How to Setup your CORTX instance.
 
