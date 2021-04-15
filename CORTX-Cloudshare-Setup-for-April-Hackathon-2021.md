@@ -29,3 +29,53 @@ Set the date to the **current time**: Example  `sudo date -s “4 APR 2021 11:0
 Add route to gateway: `sudo route add default gw 192.168.2.1 ens33`
 
 # How to Read and Write data to your CORTX instance
+
+Get your Server URL (CORTX endpoint) from the **Connection Details section -> External address** on your cortx-va-1.03 VM 
+
+![](https://user-images.githubusercontent.com/950172/114912849-571c4f00-9dd5-11eb-9795-c65b21f6a0d1.png)
+
+Check that you can connect to the CORTX server by pinging it from a computer outside the cloudshare environment by pinging the address (if you run into issues let us know on slack)
+
+![](https://user-images.githubusercontent.com/950172/114912880-63081100-9dd5-11eb-84c5-e1f60dc702a1.png)
+
+**Checking that you can connect to the CORTX server** 
+
+You can use an S3 client like [Cyberduck](https://cyberduck.io/) to test connection to the server to do this you will need the **Server URL, Access Key and Secret Key.** 
+
+You can use this example (already setup on your server) to  
+
+Server URL: From earlier instructions 
+
+Access Key: AKIAtEpiGWUcQIelPRlD1Pi6xQ 
+
+Secret Key: YNV6xS8lXnCTGSy1x2vGkmGnmdJbZSapNXaSaRhK 
+
+For example, in Cyberduck -> Open connection 
+
+Select Amazon S3 as the connection type and add the Server URL, Access Key ID and Secret Access Key 
+
+![](https://user-images.githubusercontent.com/950172/114912884-63081100-9dd5-11eb-87f0-49dea44ffb93.png)
+
+Page Break 
+
+**3) Add new S3 accounts** 
+
+Open the Windows Server 2019 Standard Machine in cloudshare. 
+
+Open Chrome and go to cortxmgm:28100 
+
+Username: admin  
+
+Password: Admin\_123 
+
+![](https://user-images.githubusercontent.com/950172/114912882-63081100-9dd5-11eb-970f-748fca7e7e97.png)
+
+**To create new S3 accounts:**  
+
+In the CORTX management console you can create new S3 accounts by going to “Manage” -> Add new account 
+
+![](https://user-images.githubusercontent.com/950172/114912883-63081100-9dd5-11eb-892b-90894054df5f.png)
+
+![](https://user-images.githubusercontent.com/950172/114912881-63081100-9dd5-11eb-80a9-bac09a28f382.png)
+
+![](https://user-images.githubusercontent.com/950172/114912885-63081100-9dd5-11eb-8fe3-14f17e7c45ca.png)
