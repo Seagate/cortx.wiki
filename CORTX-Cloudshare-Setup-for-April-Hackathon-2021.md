@@ -10,7 +10,7 @@ In this walkthrough we will show you
 
 1.  Click the link in the e-mail to “access your self-paced class”
 2.  Once you log in you should see your Virtual Machines booting up. _**Wait for all the machines to be 100% before proceeding on**._
-3.  Select the cortx-va-1.03 Linux machine
+3.  Select the cortx-va-1.03 machine
 
 Username: `cortx`
 
@@ -24,6 +24,6 @@ _**Hint: To copy and paste use the virtual keyboard on the left-hand menu**_
 
 ![](https://user-images.githubusercontent.com/950172/114910942-55ea2280-9dd3-11eb-8651-6be42d5ed556.png)
 
-Set the date to the **current time**: Example  `sudo date -s “4 APR 2021 11:00”` 
+Set the date to the **current time**: Example  `sudo date -s “4 APR 2021 11:00”`
 
 Add route to gateway: `sudo route add default gw 192.168.2.1 ens33`
