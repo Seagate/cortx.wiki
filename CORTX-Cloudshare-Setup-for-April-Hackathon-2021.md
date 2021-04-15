@@ -25,3 +25,5 @@ Username: `cortx`
 Password: `opensource!`
 
 Once logged in you should see a screen like the one below:
+
+![](https://user-images.githubusercontent.com/950172/114910227-7a91ca80-9dd2-11eb-8581-ca34077f42c9.png)
