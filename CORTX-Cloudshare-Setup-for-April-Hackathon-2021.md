@@ -64,9 +64,7 @@ Open Chrome and go to `http://192.168.2.102:28100` 
 
 Username: `admin`  
 
-Password: `Admin\_123` 
-
-![](https://user-images.githubusercontent.com/950172/114912882-63081100-9dd5-11eb-970f-748fca7e7e97.png)
+Password: `Admin_123` 
 
 **To create new S3 accounts:**  
 
