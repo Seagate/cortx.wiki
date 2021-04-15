@@ -2,7 +2,7 @@ Here are instructions on how to setup your CORTX server in Cloudshare for the ha
 
 In this walkthrough we will show you
 
-*   **How to Setup your CORTX instance**
+*   [**How to Setup your CORTX instance**](https://github.com/Seagate/cortx/wiki/CORTX-Cloudshare-Setup-for-April-Hackathon-2021#how-to-setup-your-cortx-instance)
 *   [**How to read and write data to your CORTX instance**](https://github.com/Seagate/cortx/wiki/CORTX-Cloudshare-Setup-for-April-Hackathon-2021#how-to-setup-your-cortx-instance)
 *   **How to Create new S3 accounts.**
 
@@ -27,3 +27,5 @@ _**Hint: To copy and paste use the virtual keyboard on the left-hand menu**_
 Set the date to the **current time**: Example  `sudo date -s “4 APR 2021 11:00”`
 
 Add route to gateway: `sudo route add default gw 192.168.2.1 ens33`
+
+# How to Read and Write data to your CORTX instance
