@@ -60,11 +60,11 @@ Select Amazon S3 as the connection type and add the Server URL, Access Key ID an
 
 Open the Windows Server 2019 Standard Machine in cloudshare. 
 
-Open Chrome and go to cortxmgm:28100 
+Open Chrome and go to `http://192.168.2.102:28100` 
 
-Username: admin  
+Username: `admin`  
 
-Password: Admin\_123 
+Password: `Admin\_123` 
 
 ![](https://user-images.githubusercontent.com/950172/114912882-63081100-9dd5-11eb-970f-748fca7e7e97.png)
 
