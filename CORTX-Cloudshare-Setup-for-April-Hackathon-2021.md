@@ -38,19 +38,17 @@ _**Hint: To copy and paste use the virtual keyboard on the left-hand menu**_
 
 **Checking that you can connect to the CORTX server and read and write data**
 
-You can use an S3 client like [Cyberduck](https://cyberduck.io/) to test connection to the server to do this you will need the **Server URL, Access Key and Secret Key.** 
-
-You can use this example (already setup on your server) to  
-
+*  You can use an S3 client like [Cyberduck](https://cyberduck.io/) to test connection to the server to do this you will need the **Server URL, Access Key and Secret Key.** 
+  
 Server URL: From earlier instructions 
 
 Access Key: `AKIAtEpiGWUcQIelPRlD1Pi6xQ` 
 
 Secret Key: `YNV6xS8lXnCTGSy1x2vGkmGnmdJbZSapNXaSaRhK` 
 
-For example, in Cyberduck -> Open connection 
+In Cyberduck -> Open connection 
 
-Select Amazon S3 as the connection type and add the Server URL, Access Key ID and Secret Access Key 
+Select **Amazon S3** as the connection type and add the Server URL, Access Key ID and Secret Access Key 
 
 ![](https://user-images.githubusercontent.com/950172/115060329-9497df80-9e9c-11eb-8034-39c43fa03483.png)
 
