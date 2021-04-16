@@ -54,7 +54,7 @@ For example, in Cyberduck -> Open connection 
 
 Select Amazon S3 as the connection type and add the Server URL, Access Key ID and Secret Access Key 
 
-![](https://user-images.githubusercontent.com/950172/114912884-63081100-9dd5-11eb-87f0-49dea44ffb93.png)
+![](https://user-images.githubusercontent.com/950172/115060329-9497df80-9e9c-11eb-8034-39c43fa03483.png)
 
 # **How to Add new S3 accounts** 
 
