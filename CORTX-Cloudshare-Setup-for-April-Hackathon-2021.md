@@ -70,8 +70,4 @@ Password: `Admin_123` 
 
 In the CORTX management console you can create new S3 accounts by going to “Manage” -> Add new account 
 
-![](https://user-images.githubusercontent.com/950172/114912883-63081100-9dd5-11eb-892b-90894054df5f.png)
-
-![](https://user-images.githubusercontent.com/950172/114912881-63081100-9dd5-11eb-80a9-bac09a28f382.png)
-
-![](https://user-images.githubusercontent.com/950172/114912885-63081100-9dd5-11eb-8fe3-14f17e7c45ca.png)
+![](https://user-images.githubusercontent.com/950172/115048668-a5415900-9e8e-11eb-8eb2-64497776cc94.png)
