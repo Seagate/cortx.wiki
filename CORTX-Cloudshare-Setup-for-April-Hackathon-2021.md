@@ -28,15 +28,15 @@ _**Hint: To copy and paste use the virtual keyboard on the left-hand menu**_
 
 # How to Read and Write data to your CORTX instance
 
-Get your Server URL (CORTX endpoint) from the **Connection Details section -> External address** on your cortx-va-1.03 VM 
+*   Get your Server URL (CORTX endpoint) from the **Connection Details section -> External address** on your cortx-va-1.03 VM 
 
 ![](https://user-images.githubusercontent.com/950172/114912849-571c4f00-9dd5-11eb-9795-c65b21f6a0d1.png)
 
-Check that you can connect to the CORTX server by pinging it from a computer outside the cloudshare environment by pinging the address (if you run into issues let us know on slack)
+*   Check that you can connect to the CORTX server by pinging it from a computer outside the cloudshare environment by pinging the address (if you run into issues let us know on slack)
 
 ![](https://user-images.githubusercontent.com/950172/114912880-63081100-9dd5-11eb-84c5-e1f60dc702a1.png)
 
-**Checking that you can connect to the CORTX server** 
+**Checking that you can connect to the CORTX server and read and write data**
 
 You can use an S3 client like [Cyberduck](https://cyberduck.io/) to test connection to the server to do this you will need the **Server URL, Access Key and Secret Key.** 
 
