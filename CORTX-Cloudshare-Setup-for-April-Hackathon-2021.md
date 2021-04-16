@@ -28,7 +28,7 @@ _**Hint: To copy and paste use the virtual keyboard on the left-hand menu**_
 
 # How to Read and Write data to your CORTX instance
 
-*   Get your Server URL (CORTX endpoint) from the **Connection Details section -> External address** on your cortx-va-1.03 VM 
+*   Get your Server URL (CORTX endpoint) from the **Connection Details section -> External address** on your cortx-va-1.03 VM
 
 ![](https://user-images.githubusercontent.com/950172/114912849-571c4f00-9dd5-11eb-9795-c65b21f6a0d1.png)
 
@@ -38,9 +38,9 @@ _**Hint: To copy and paste use the virtual keyboard on the left-hand menu**_
 
 **Checking that you can connect to the CORTX server and read and write data**
 
-*  You can use an S3 client like [Cyberduck](https://cyberduck.io/) to test connection to the server to do this you will need the **Server URL, Access Key and Secret Key.** 
-  
-Server URL: From earlier instructions 
+*   You can use an S3 client like [Cyberduck](https://cyberduck.io/) to test connection to the server to do this you will need the **Server URL, Access Key and Secret Key.**   
+        
+    Server URL: From earlier instructions
 
 Access Key: `AKIAtEpiGWUcQIelPRlD1Pi6xQ` 
 
@@ -50,7 +50,7 @@ In Cyberduck -> Open connection 
 
 Select **Amazon S3** as the connection type and add the Server URL, Access Key ID and Secret Access Key 
 
-![](https://user-images.githubusercontent.com/950172/115060329-9497df80-9e9c-11eb-8034-39c43fa03483.png)
+![](https://user-images.githubusercontent.com/950172/115065656-3fab9780-9ea3-11eb-8441-e363f7081c14.png)
 
 # **How to Add new S3 accounts** 
 
