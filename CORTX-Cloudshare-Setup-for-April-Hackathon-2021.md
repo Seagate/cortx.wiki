@@ -8,13 +8,15 @@ In this walkthrough we will show you
 
 # How to Setup your CORTX instance.
 
-1.  Click the link in the e-mail to “access your self-paced class”
-2.  Once you log in you should see your Virtual Machines booting up. _**Wait for all the machines to be 100% before proceeding on**._
+1.  Click the link in the e-mail to “access your self-paced class” \[JB: What email?  I know which email but the anonymous reader will not.\]
+2.  Once you log in you should see your three Virtual Machines booting up \[JB: as can be seen by the spinning circles in the top tabs.\]. _**Wait for all the machines to be 100% before proceeding on** \[JB: which might take a few minutes\].  \[JB: please provide the names of the three to reassure the reader that they are looking at the right thing\]._
 3.  Select the cortx-va-1.03 machine
 
 Username: `cortx`
 
 Password: `opensource!`
+
+\[JB: I didn't seem to need uname/pword at this step\]
 
 Once logged in you should see a screen like the one below:
 
@@ -24,7 +26,7 @@ _**Hint: To copy and paste use the virtual keyboard on the left-hand menu**_
 
 ![](https://user-images.githubusercontent.com/950172/114910942-55ea2280-9dd3-11eb-8651-6be42d5ed556.png)
 
-4\. Add route to gateway: `sudo route add default gw 192.168.2.1 ens33`
+4\. Add route to gateway: `sudo route add default gw 192.168.2.1 ens33` \[JB: by pasting this into the CORTX VM\]
 
 # How to Read and Write data to your CORTX instance
 
@@ -38,25 +40,27 @@ _**Hint: To copy and paste use the virtual keyboard on the left-hand menu**_
 
 **Checking that you can connect to the CORTX server and read and write data**
 
-*   You can use an S3 client like [Cyberduck](https://cyberduck.io/) to test connection to the server to do this you will need the **Server URL, Access Key and Secret Key.**   
-        
-    Server URL: From earlier instructions
-
-Access Key: `AKIAtEpiGWUcQIelPRlD1Pi6xQ` 
-
-Secret Key: `YNV6xS8lXnCTGSy1x2vGkmGnmdJbZSapNXaSaRhK` 
+*   You can use an S3 client like [Cyberduck](https://cyberduck.io/) to test connection to the server to do this you will need the **Server URL, Access Key and Secret Key.**
 
 In Cyberduck -> Open connection 
 
 Select **Amazon S3** as the connection type and add the Server URL, Access Key ID and Secret Access Key 
 
+*   Server URL: the same one you just pinged in the previous instruction
+*   Access Key: `AKIAtEpiGWUcQIelPRlD1Pi6xQ` 
+*   Secret Key: `YNV6xS8lXnCTGSy1x2vGkmGnmdJbZSapNXaSaRhK` 
+
 ![](https://user-images.githubusercontent.com/950172/115065656-3fab9780-9ea3-11eb-8441-e363f7081c14.png)
+
+\[jb: then click Connect?  Then what?\]  I clicked connect and got an error:
+
+![](https://user-images.githubusercontent.com/2047294/115097507-e580f580-9ee7-11eb-8d4c-632bd4f7c160.png)
 
 # **How to Add new S3 accounts** 
 
 Open the Windows Server 2019 Standard Machine in cloudshare. 
 
-Open Chrome and go to `http://192.168.2.102:28100` 
+Open Chrome and go to `http://192.168.2.102:28100` \[jb: for me it was already open and at this URL\]
 
 Username: `admin`  
 
@@ -67,3 +71,5 @@ Password: `Admin_123` 
 In the CORTX management console you can create new S3 accounts by going to “Manage” -> Add new account 
 
 ![](https://user-images.githubusercontent.com/950172/115048668-a5415900-9e8e-11eb-8eb2-64497776cc94.png)
+
+\[jb: and then what?\]
