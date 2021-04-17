@@ -47,8 +47,8 @@ In Cyberduck -> Open connection 
 Select **Amazon S3** as the connection type and add the Server URL, Access Key ID and Secret Access Key 
 
 *   Server URL: the same one you just pinged in the previous instruction
-*   Access Key: `AKIAtEpiGWUcQIelPRlD1Pi6xQ` 
-*   Secret Key: `YNV6xS8lXnCTGSy1x2vGkmGnmdJbZSapNXaSaRhK` 
+*   Access Key: `AKIAtEpiGWUcQIelPRlD1Pi6xQ`
+*   Secret Key: `YNV6xS8lXnCTGSy1x2vGkmGnmdJbZSapNXaSaRhK`
 
 ![](https://user-images.githubusercontent.com/950172/115065656-3fab9780-9ea3-11eb-8441-e363f7081c14.png)
 
@@ -68,7 +68,7 @@ Password: `Admin_123` 
 
 **To create new S3 accounts:**  
 
-In the CORTX management console you can create new S3 accounts by going to “Manage” -> Add new account 
+In the CORTX management console you can create new S3 accounts by going to “Manage” -> Add new account \[jb: why do I want to add a new account?  Do I create a new admin account?  A new S3 account?\]
 
 ![](https://user-images.githubusercontent.com/950172/115048668-a5415900-9e8e-11eb-8eb2-64497776cc94.png)
 
