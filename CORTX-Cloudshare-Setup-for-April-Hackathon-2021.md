@@ -10,6 +10,7 @@ In this walkthrough we will show you
 
 Before you start you should have received an e-mail like the one below. If you have not let us know in slack and we will send you an invitation:
 
+![](https://user-images.githubusercontent.com/950172/115115878-9e2c5080-9f4b-11eb-9f5b-ee67c73c9a9c.png)
 
 1.  Click the link in the e-mail to “access your self-paced class” \[JB: What email?  I know which email but the anonymous reader will not.\]
 2.  Once you log in you should see your three Virtual Machines booting up \[JB: as can be seen by the spinning circles in the top tabs.\]. _**Wait for all the machines to be 100% before proceeding on** \[JB: which might take a few minutes\].  \[JB: please provide the names of the three to reassure the reader that they are looking at the right thing\]._
