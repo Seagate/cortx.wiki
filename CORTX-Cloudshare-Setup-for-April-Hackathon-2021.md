@@ -51,8 +51,6 @@ Select **Amazon S3** as the connection type and add the Server URL, Access Key I
 *   Access Key: `AKIAtEpiGWUcQIelPRlD1Pi6xQ`
 *   Secret Key: `YNV6xS8lXnCTGSy1x2vGkmGnmdJbZSapNXaSaRhK`
 
-**Note:** Make sure to use the secret key on this page (shown right above here) and not the one from the notepad on the windows server (i.e. the .csv file).
-
 ![](https://user-images.githubusercontent.com/950172/115065656-3fab9780-9ea3-11eb-8441-e363f7081c14.png)
 
 \[jb: then click Connect?  Then what?\]  I clicked connect and got an error:
