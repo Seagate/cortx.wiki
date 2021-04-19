@@ -38,7 +38,7 @@ You should see 3 machines.
 
 ![](https://user-images.githubusercontent.com/950172/115271592-58f65300-a0f2-11eb-846d-3f0100f44ab3.png)
 
-### Step 4: Add route to gateway: `sudo route add default gw 192.168.2.1 ens33` \[JB: by pasting this into the CORTX VM\]
+### Step 4: Add route to gateway by running this command in the CORTX VM: `sudo route add default gw 192.168.2.1 ens33` 
 
 _**Hint: To copy and paste use the virtual keyboard on the left-hand menu**_
 
