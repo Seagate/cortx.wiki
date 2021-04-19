@@ -4,9 +4,9 @@ The Cloudshare environment gives you access to a CORTX instance running on a rem
 
 In this walkthrough we will show you
 
-*   [**How to Setup your CORTX instance**](https://github.com/Seagate/cortx/wiki/CORTX-Cloudshare-Setup-for-April-Hackathon-2021#how-to-setup-your-cortx-instance)
+*   [**How to setup your CORTX instance**](https://github.com/Seagate/cortx/wiki/CORTX-Cloudshare-Setup-for-April-Hackathon-2021#how-to-setup-your-cortx-instance)
 *   [**How to read and write data to your CORTX instance**](https://github.com/Seagate/cortx/wiki/CORTX-Cloudshare-Setup-for-April-Hackathon-2021#how-to-read-and-write-data-to-your-cortx-instance)
-*   [**How to Create new S3 accounts**](https://github.com/Seagate/cortx/wiki/CORTX-Cloudshare-Setup-for-April-Hackathon-2021#how-to-add-new-s3-accounts)
+*   [**How to create and manage S3 accounts**](https://github.com/Seagate/cortx/wiki/CORTX-Cloudshare-Setup-for-April-Hackathon-2021#how-to-add-new-s3-accounts)
 
 # How to Setup your CORTX instance.
 
@@ -76,19 +76,23 @@ Once you connect you should see a existing bucket `testbucket` where you can rea
 
 ![](https://user-images.githubusercontent.com/950172/115274196-46c9e400-a0f5-11eb-9e67-c0e3507099d7.png)
 
-# **How to Add new S3 accounts** 
+# **How to Create and Manage S3 accounts** 
+
+You can create and manage your S3 accounts using the Windows Server 2019 machine in cloudshare. 
 
 Open the Windows Server 2019 Standard Machine in cloudshare. 
 
-Open Chrome and go to `http://192.168.2.102:28100/#/manage` \[jb: for me it was already open and at this URL\] \[Patrick: for me it was already open and at this URL, but when I entered `http://192.168.2.102:28100` into Chrome I got an error in Chrome that the IP didn't return any data, so I entered `http://192.168.2.102:28100/#/manage` into Chrome and this worked fine with no issue\]
+If not already open, open Chrome and go to `http://192.168.2.102:28100/#/manage` 
 
 Username: `admin`  
 
 Password: `Admin_123` 
 
+Depending on your integration you may run to create new S3 accounts with different credentials
+
 **To create new S3 accounts:**  
 
-In the CORTX management console you can create new S3 accounts by going to “Manage” -> Add new account \[jb: why do I want to add a new account?  Do I create a new admin account?  A new S3 account?\]
+In the CORTX management console you can create new S3 accounts by going to “Manage” -> Add new account 
 
 ![](https://user-images.githubusercontent.com/950172/115048668-a5415900-9e8e-11eb-8eb2-64497776cc94.png)
 
