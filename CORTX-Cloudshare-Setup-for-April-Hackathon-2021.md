@@ -46,6 +46,8 @@ _**Hint: To copy and paste use the virtual keyboard on the left-hand menu**_
 
 # How to Read and Write data to your CORTX instance
 
+**Pre-requisites:**  
+
 *   Get your Server URL (CORTX endpoint) from the **Connection Details section -> External address** on your cortx-va-1.03 VM
 
 ![](https://user-images.githubusercontent.com/950172/114912849-571c4f00-9dd5-11eb-9795-c65b21f6a0d1.png)
@@ -70,11 +72,8 @@ Select **Amazon S3** as the connection type and add the Server URL, Access Key I
 
 ![](https://user-images.githubusercontent.com/950172/115065656-3fab9780-9ea3-11eb-8441-e363f7081c14.png)
 
-\[jb: then click Connect?  Then what?\]  I clicked connect and got an error:
+Once you connect you should see a existing bucket `testbucket` where you can read and write data to.
 
-![](https://user-images.githubusercontent.com/2047294/115097507-e580f580-9ee7-11eb-8d4c-632bd4f7c160.png)
-
-Once you have connected you will be able to upload data to your s3 bucket. 
 
 # **How to Add new S3 accounts** 
 
