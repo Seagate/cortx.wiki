@@ -32,6 +32,8 @@ _**Hint: To copy and paste use the virtual keyboard on the left-hand menu**_
 
 4\. Add route to gateway: `sudo route add default gw 192.168.2.1 ens33` \[JB: by pasting this into the CORTX VM\]
 
+# Create an S3 account and Write Data to your CORTX instance
+
 # How to Read and Write data to your CORTX instance
 
 *   Get your Server URL (CORTX endpoint) from the **Connection Details section -> External address** on your cortx-va-1.03 VM
@@ -54,17 +56,21 @@ Select **Amazon S3** as the connection type and add the Server URL, Access Key I
 *   Access Key: `AKIAtEpiGWUcQIelPRlD1Pi6xQ`
 *   Secret Key: `YNV6xS8lXnCTGSy1x2vGkmGnmdJbZSapNXaSaRhK`
 
+**Note:** Make sure to use the secret key on this page (shown right above here) and not the one from the notepad on the windows server (i.e. the .csv file).
+
 ![](https://user-images.githubusercontent.com/950172/115065656-3fab9780-9ea3-11eb-8441-e363f7081c14.png)
 
 \[jb: then click Connect?  Then what?\]  I clicked connect and got an error:
 
 ![](https://user-images.githubusercontent.com/2047294/115097507-e580f580-9ee7-11eb-8d4c-632bd4f7c160.png)
 
+Once you have connected you will be able to upload data to your s3 bucket. 
+
 # **How to Add new S3 accounts** 
 
 Open the Windows Server 2019 Standard Machine in cloudshare. 
 
-Open Chrome and go to `http://192.168.2.102:28100` \[jb: for me it was already open and at this URL\]
+Open Chrome and go to `http://192.168.2.102:28100/#/manage` \[jb: for me it was already open and at this URL\] \[Patrick: for me it was already open and at this URL, but when I entered `http://192.168.2.102:28100` into Chrome I got an error in Chrome that the IP didn't return any data, so I entered `http://192.168.2.102:28100/#/manage` into Chrome and this worked fine with no issue\]
 
 Username: `admin`  
 
