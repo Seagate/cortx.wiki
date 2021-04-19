@@ -92,8 +92,6 @@ Depending on your integration you may run to create new S3 accounts with differe
 
 **To create new S3 accounts:**  
 
-In the CORTX management console you can create new S3 accounts by going to “Manage” -> Add new account 
+In the CORTX management console you can create new S3 accounts by going to “Manage” -> S3 account -> Add new account 
 
-![](https://user-images.githubusercontent.com/950172/115048668-a5415900-9e8e-11eb-8eb2-64497776cc94.png)
-
-\[jb: and then what?\]
+![](https://user-images.githubusercontent.com/950172/115275445-a674bf00-a0f6-11eb-9746-ab48ffb49464.png)
