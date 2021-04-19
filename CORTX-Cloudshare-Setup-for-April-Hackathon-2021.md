@@ -17,7 +17,7 @@ If you have not let us know in slack and we will send you an invitation:
 
 1.  Click the link in the e-mail to “access your self-paced class” 
 2.  Once you log in you should see your three Virtual Machines booting up, as can be seen by the spinning circles in the top tabs. 
-* _**Wait a couple of minutes for all the machines to be 100% before proceeding on**. 
+* _**Wait a couple of minutes for all the machines to be 100% before proceeding on.**_ 
 * You should see 3 machines.
 
  \[JB: please provide the names of the three to reassure the reader that they are looking at the right thing\]._
