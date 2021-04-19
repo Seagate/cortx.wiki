@@ -22,10 +22,13 @@ If you have not let us know in slack and we will send you an invitation.
 ### Step 2:  Once you log in you should see your three Virtual Machines booting up, as can be seen by the spinning circles in the top tabs. 
 * _**Wait a couple of minutes for all the machines to be 100% before proceeding on.**_ 
 * You should see 3 machines.
+
  (1) cortx-va-1.0.3
+
  (2) Ubuntu 20.04 LTS Server Singleton
+
  (3) Windows Server 2019 Standard
- \[JB: please provide the names of the three to reassure the reader that they are looking at the right thing\]._
+
 ### Step 3:  Select the cortx-va-1.03 machine
 
 Once logged in you should see a screen like the one below:
