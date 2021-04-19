@@ -10,36 +10,39 @@ In this walkthrough we will show you
 
 # How to Setup your CORTX instance.
 
-**Pre-requisites:** 
-Before you start you should have received an e-mail like the one below. 
+**Pre-requisites:**  
+Before you start you should have received an e-mail like the one below.  
 If you have not let us know in slack and we will send you an invitation.
 
 ![](https://user-images.githubusercontent.com/950172/115115878-9e2c5080-9f4b-11eb-9f5b-ee67c73c9a9c.png)
 
-***
+---
 
-### Step 1:  Click the link in the e-mail to “access your self-paced class” 
-### Step 2:  Once you log in you should see your three Virtual Machines booting up, as can be seen by the spinning circles in the top tabs. 
-* _**Wait a couple of minutes for all the machines to be 100% before proceeding on.**_ 
-* You should see 3 machines.
+### Step 1: Click the link in the e-mail to “access your self-paced class”
 
- (1) cortx-va-1.0.3
+### Step 2: Once you log in you should see your three Virtual Machines booting up, as can be seen by the spinning circles in the top tabs.
 
- (2) Ubuntu 20.04 LTS Server Singleton
+_**Wait a couple of minutes for all the machines to be 100% before proceeding on.**_
 
- (3) Windows Server 2019 Standard
+You should see 3 machines.
 
-### Step 3:  Select the cortx-va-1.03 machine
+(1) cortx-va-1.0.3
 
-Once logged in you should see a screen like the one below:
+(2) Ubuntu 20.04 LTS Server Singleton
 
-![](https://user-images.githubusercontent.com/950172/114911434-da3ca580-9dd3-11eb-8660-6f1ea5e74fe1.png)
+(3) Windows Server 2019 Standard
+
+![](https://user-images.githubusercontent.com/950172/115271504-47ad4680-a0f2-11eb-8331-94f7e71529da.png)
+
+### Step 3: Select the cortx-va-1.03 machine
+
+![](https://user-images.githubusercontent.com/950172/115271592-58f65300-a0f2-11eb-846d-3f0100f44ab3.png)
+
+## Step 4: Add route to gateway: `sudo route add default gw 192.168.2.1 ens33` \[JB: by pasting this into the CORTX VM\]
 
 _**Hint: To copy and paste use the virtual keyboard on the left-hand menu**_
 
 ![](https://user-images.githubusercontent.com/950172/114910942-55ea2280-9dd3-11eb-8651-6be42d5ed556.png)
-
-4\. Add route to gateway: `sudo route add default gw 192.168.2.1 ens33` \[JB: by pasting this into the CORTX VM\]
 
 # Create an S3 account and Write Data to your CORTX instance
 
