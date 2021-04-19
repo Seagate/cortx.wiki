@@ -6,7 +6,7 @@ In this walkthrough we will show you
 
 *   [**How to setup your CORTX instance**](https://github.com/Seagate/cortx/wiki/CORTX-Cloudshare-Setup-for-April-Hackathon-2021#how-to-setup-your-cortx-instance)
 *   [**How to read and write data to your CORTX instance**](https://github.com/Seagate/cortx/wiki/CORTX-Cloudshare-Setup-for-April-Hackathon-2021#how-to-read-and-write-data-to-your-cortx-instance)
-*   [**How to create and manage S3 accounts**](https://github.com/Seagate/cortx/wiki/CORTX-Cloudshare-Setup-for-April-Hackathon-2021#how-to-add-new-s3-accounts)
+*   [**How to manage your CORTX instance and create and manage S3 accounts**](https://github.com/Seagate/cortx/wiki/CORTX-Cloudshare-Setup-for-April-Hackathon-2021#how-to-add-new-s3-accounts)
 
 # How to Setup your CORTX instance.
 
@@ -27,7 +27,7 @@ You should see 3 machines as in this screen shot:
 
 ![](https://user-images.githubusercontent.com/2047294/115277272-4df6ef00-a101-11eb-9cba-49a6bd5bf736.png)
 
-1.  **cortx-va-1.0.3** 
+1.  **cortx-va-1.0.3**
     1.  in the screen shot, this one has not yet finished as can be seen by the spinning circle
     2.  this is the virtual machine (VM) in which CORTX itself runs
     3.  this VM has two important networking interfaces
@@ -79,7 +79,7 @@ In Cyberduck -> Open connection 
 
 First, select **Amazon S3** as the connection type and then add the Server URL, Access Key ID and Secret Access Key 
 
-*   Server URL: the same one you just pinged in the previous instruction 
+*   Server URL: the same one you just pinged in the previous instruction
 *   Access Key: `AKIAtEpiGWUcQIelPRlD1Pi6xQ`
 *   Secret Key: `YNV6xS8lXnCTGSy1x2vGkmGnmdJbZSapNXaSaRhK`
 
