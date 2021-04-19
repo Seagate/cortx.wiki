@@ -38,7 +38,7 @@ You should see 3 machines.
 
 ![](https://user-images.githubusercontent.com/950172/115271592-58f65300-a0f2-11eb-846d-3f0100f44ab3.png)
 
-### Step 4: Add the default route to the gateway by running this command in the CORTX VM: `sudo route add default gw 192.168.2.1 ens33` 
+### Step 4: Add the default route to the gateway by running this command in the CORTX VM: `sudo route add default gw 192.168.2.1 ens33`
 
 _**Hint: To copy and paste use the virtual keyboard on the left-hand menu**_
 
@@ -46,7 +46,7 @@ _**Hint: To copy and paste use the virtual keyboard on the left-hand menu**_
 
 # How to Read and Write data to your CORTX instance
 
-**Pre-requisites:**  
+**Pre-requisites:**
 
 *   Get your Server URL (CORTX endpoint) from the **Connection Details section -> External address** on your cortx-va-1.03 VM
 
@@ -74,6 +74,7 @@ Select **Amazon S3** as the connection type and add the Server URL, Access Key I
 
 Once you connect you should see a existing bucket `testbucket` where you can read and write data to.
 
+![](https://user-images.githubusercontent.com/950172/115274196-46c9e400-a0f5-11eb-9e67-c0e3507099d7.png)
 
 # **How to Add new S3 accounts** 
 
