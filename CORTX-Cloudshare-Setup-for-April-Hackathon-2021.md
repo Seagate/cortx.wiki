@@ -16,12 +16,6 @@ Before you start you should have received an e-mail like the one below. If you h
 2.  Once you log in you should see your three Virtual Machines booting up \[JB: as can be seen by the spinning circles in the top tabs.\]. _**Wait for all the machines to be 100% before proceeding on** \[JB: which might take a few minutes\].  \[JB: please provide the names of the three to reassure the reader that they are looking at the right thing\]._
 3.  Select the cortx-va-1.03 machine
 
-Username: `cortx`
-
-Password: `opensource!`
-
-\[JB: I didn't seem to need uname/pword at this step\]
-
 Once logged in you should see a screen like the one below:
 
 ![](https://user-images.githubusercontent.com/950172/114911434-da3ca580-9dd3-11eb-8660-6f1ea5e74fe1.png)
