@@ -8,7 +8,8 @@ In this walkthrough we will show you
 
 # How to Setup your CORTX instance.
 
-Before you start you should have received an e-mail like the one below. If you have not let us know in slack and we will send you an invitation:
+Before you start you should have received an e-mail like the one below. 
+If you have not let us know in slack and we will send you an invitation:
 
 ![](https://user-images.githubusercontent.com/950172/115115878-9e2c5080-9f4b-11eb-9f5b-ee67c73c9a9c.png)
 
