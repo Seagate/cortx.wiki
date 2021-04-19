@@ -1,5 +1,7 @@
 Here are instructions on how to setup your CORTX server in Cloudshare for the hackathon.
 
+The Cloudshare environment gives you access to a CORTX instance running on a remote server with S3 credentials already preconfigured.
+
 In this walkthrough we will show you
 
 *   [**How to Setup your CORTX instance**](https://github.com/Seagate/cortx/wiki/CORTX-Cloudshare-Setup-for-April-Hackathon-2021#how-to-setup-your-cortx-instance)
