@@ -52,12 +52,12 @@
 | 3 Node-Deployment-(2+1)-Hare-Manual Setup | | NA | [MP4](https://www.youtube.com/watch?v=IAiLglE0RaA&list=PLOLUar3XSz2P_4MxY4z0ut9-dMGDnpFPp&index=37) |
 | Motr – 3 node bootstrap demo on VM | | NA | [MP4](https://www.youtube.com/watch?v=oGvl7GquIHg&list=PLOLUar3XSz2P_4MxY4z0ut9-dMGDnpFPp&index=38) |
 | Motr and HARE 3 node bootstrap demo on HW | | NA | [MP4](https://www.youtube.com/watch?v=RzmobJ0XEwA&list=PLOLUar3XSz2P_4MxY4z0ut9-dMGDnpFPp&index=39) |
-| **Others** |        |        |        |
+| **CORTXv2** |        |        |        |
 | S3 -Ceph and Splunk Usage | | NA | [MP4](https://www.youtube.com/watch?v=2jsSbPWVN0s&list=PLOLUar3XSz2P_4MxY4z0ut9-dMGDnpFPp&index=24) |
 | S3 - M0KV Metadata Parsing Tool demo | | NA | [MP4](https://www.youtube.com/watch?v=l3jHHBdSzgY&list=PLOLUar3XSz2P_4MxY4z0ut9-dMGDnpFPp&index=25) |
-| Intel ISA Encode & Recover Demo ut and ub |  | NA | [MP4](https://www.youtube.com/watch?v=-QvE9BZPE0k&list=PLOLUar3XSz2P_4MxY4z0ut9-dMGDnpFPp&index=17) |
 | S3 - Fault Tolerance Overview| | NA | [MP4]() |
 | S3 - Fault Tolerance | | NA | [MP4]() |
+| Intel ISA Encode & Recover Demo ut and ub |  | NA | [MP4](https://www.youtube.com/watch?v=-QvE9BZPE0k&list=PLOLUar3XSz2P_4MxY4z0ut9-dMGDnpFPp&index=17) |
 | 3 Node Provisioning | | NA | [MP4]() |
 | Build Deploy per Task | | NA | [MP4]() |
 | Demo for Local CORTX Component Compilation using Docker Image | | NA | [MP4]() |
@@ -65,4 +65,3 @@
 | HARE hctl node start-stop | | NA | [MP4]() |
 | IOstat Collection Tool | | NA | [MP4]() |
 | RPC UT Demo Using Libafabric Transport |  | NA | [MP4]() |
-| Provisioner - Full Stack Deployment |  | NA | [MP4]() |
