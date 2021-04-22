@@ -32,7 +32,7 @@
 | CORTX HA Mini Provisioner All Components Start Services | Feb 8  | NA | [MP4](https://www.youtube.com/watch?v=8fv639md4Xs&list=PLOLUar3XSz2P_4MxY4z0ut9-dMGDnpFPp&index=28) |
 | CORTX S3 IO Functional Operations | Feb 8  | NA | [MP4](https://www.youtube.com/watch?v=c0IQGg-W1fo&list=PLOLUar3XSz2P_4MxY4z0ut9-dMGDnpFPp&index=21) |
 | CORTX CSM Functional Operations | Feb 8  | NA | [MP4](https://www.youtube.com/watch?v=ZnQdcy0P_d8&list=PLOLUar3XSz2P_4MxY4z0ut9-dMGDnpFPp&index=20) |
-| Provisioner | Mar 23  | NA | [MP4]() |
+| Provisioner - Full Stack Deployment | Mar 23 | NA | [MP4]() |
 | **DevOps Component Deployment** |        |        |        | 
 | Single Node VM Deployment | Feb 8  | NA | [MP4]() |
 | DevOps mini Provisioner Component CSM R2 Deployment | Feb 5  | NA | [MP4]() |
@@ -44,9 +44,9 @@
 | HA Proxy Dynamic Configuration Reload | Jan 12  | NA | [MP4]() |
 | HA Proxy Queue Mode | Jan 12  | NA | [MP4](https://www.youtube.com/watch?v=C7d7Qg55oL4&list=PLOLUar3XSz2P_4MxY4z0ut9-dMGDnpFPp&index=19) |
 | **Perf-Tools** |        |        |        |
-| AutoPerf | Feb 3  | [PDF]() | [MP4](https://www.youtube.com/watch?v=a5axa78rwsk&list=PLOLUar3XSz2P_4MxY4z0ut9-dMGDnpFPp&index=33) |
-| PerfLine | Feb 10  | [PDF]() | [MP4](https://www.youtube.com/watch?v=iTDIqAoIXD0&list=PLOLUar3XSz2P_4MxY4z0ut9-dMGDnpFPp&index=11) |
-| PerfPro | Feb 3  | [PDF]() | [MP4](https://www.youtube.com/watch?v=MCWLNgQ1tSQ&list=PLOLUar3XSz2P_4MxY4z0ut9-dMGDnpFPp&index=29) |
+| AutoPerf | Feb 3  | NA | [MP4](https://www.youtube.com/watch?v=a5axa78rwsk&list=PLOLUar3XSz2P_4MxY4z0ut9-dMGDnpFPp&index=33) |
+| PerfLine | Feb 10  | NA | [MP4](https://www.youtube.com/watch?v=iTDIqAoIXD0&list=PLOLUar3XSz2P_4MxY4z0ut9-dMGDnpFPp&index=11) |
+| PerfPro | Feb 3  | NA | [MP4](https://www.youtube.com/watch?v=MCWLNgQ1tSQ&list=PLOLUar3XSz2P_4MxY4z0ut9-dMGDnpFPp&index=29) |
 | **3 Node Demo** |        |        |        |
 | 3 Node HW Scale Out | | NA | [MP4](https://www.youtube.com/watch?v=MYDr_-v0upU&list=PLOLUar3XSz2P_4MxY4z0ut9-dMGDnpFPp&index=35) |
 | 3 Node-Deployment-(2+1)-Hare-Manual Setup | | NA | [MP4](https://www.youtube.com/watch?v=IAiLglE0RaA&list=PLOLUar3XSz2P_4MxY4z0ut9-dMGDnpFPp&index=37) |
@@ -56,3 +56,13 @@
 | S3 -Ceph and Splunk Usage | | NA | [MP4](https://www.youtube.com/watch?v=2jsSbPWVN0s&list=PLOLUar3XSz2P_4MxY4z0ut9-dMGDnpFPp&index=24) |
 | S3 - M0KV Metadata Parsing Tool demo | | NA | [MP4](https://www.youtube.com/watch?v=l3jHHBdSzgY&list=PLOLUar3XSz2P_4MxY4z0ut9-dMGDnpFPp&index=25) |
 | Intel ISA Encode & Recover Demo ut and ub |  | NA | [MP4](https://www.youtube.com/watch?v=-QvE9BZPE0k&list=PLOLUar3XSz2P_4MxY4z0ut9-dMGDnpFPp&index=17) |
+| S3 - Fault Tolerance Overview| | NA | [MP4]() |
+| S3 - Fault Tolerance | | NA | [MP4]() |
+| 3 Node Provisioning | | NA | [MP4]() |
+| Build Deploy per Task | | NA | [MP4]() |
+| Demo for Local CORTX Component Compilation using Docker Image | | NA | [MP4]() |
+| DNS RR | | NA | [MP4]() |
+| HARE hctl node start-stop | | NA | [MP4]() |
+| IOstat Collection Tool | | NA | [MP4]() |
+| RPC UT Demo Using Libafabric Transport |  | NA | [MP4]() |
+| Provisioner - Full Stack Deployment |  | NA | [MP4]() |
