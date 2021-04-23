@@ -48,20 +48,20 @@
 | PerfLine | Feb 10  | NA | [MP4](https://www.youtube.com/watch?v=iTDIqAoIXD0&list=PLOLUar3XSz2P_4MxY4z0ut9-dMGDnpFPp&index=11) |
 | PerfPro | Feb 3  | NA | [MP4](https://www.youtube.com/watch?v=MCWLNgQ1tSQ&list=PLOLUar3XSz2P_4MxY4z0ut9-dMGDnpFPp&index=29) |
 | **3 Node Demo** |        |        |        |
-| 3 Node HW Scale Out | | NA | [MP4](https://www.youtube.com/watch?v=MYDr_-v0upU&list=PLOLUar3XSz2P_4MxY4z0ut9-dMGDnpFPp&index=35) |
-| 3 Node-Deployment-(2+1)-Hare-Manual Setup | | NA | [MP4](https://www.youtube.com/watch?v=IAiLglE0RaA&list=PLOLUar3XSz2P_4MxY4z0ut9-dMGDnpFPp&index=37) |
-| Motr – 3 node bootstrap demo on VM | | NA | [MP4](https://www.youtube.com/watch?v=oGvl7GquIHg&list=PLOLUar3XSz2P_4MxY4z0ut9-dMGDnpFPp&index=38) |
-| Motr and HARE 3 node bootstrap demo on HW | | NA | [MP4](https://www.youtube.com/watch?v=RzmobJ0XEwA&list=PLOLUar3XSz2P_4MxY4z0ut9-dMGDnpFPp&index=39) |
+| 3 Node HW Scale Out | July 21 | NA | [MP4](https://www.youtube.com/watch?v=MYDr_-v0upU&list=PLOLUar3XSz2P_4MxY4z0ut9-dMGDnpFPp&index=35) |
+| 3 Node-Deployment-(2+1)-Hare-Manual Setup | July 4 | NA | [MP4](https://www.youtube.com/watch?v=IAiLglE0RaA&list=PLOLUar3XSz2P_4MxY4z0ut9-dMGDnpFPp&index=37) |
+| Motr – 3 node bootstrap demo on VM | July 4 | NA | [MP4](https://www.youtube.com/watch?v=oGvl7GquIHg&list=PLOLUar3XSz2P_4MxY4z0ut9-dMGDnpFPp&index=38) |
+| Motr and HARE 3 node bootstrap demo on HW | July 21 | NA | [MP4](https://www.youtube.com/watch?v=RzmobJ0XEwA&list=PLOLUar3XSz2P_4MxY4z0ut9-dMGDnpFPp&index=39) |
 | **CORTXv2** |        |        |        |
-| S3 -Ceph and Splunk Usage | | NA | [MP4](https://www.youtube.com/watch?v=2jsSbPWVN0s&list=PLOLUar3XSz2P_4MxY4z0ut9-dMGDnpFPp&index=24) |
-| S3 - M0KV Metadata Parsing Tool demo | | NA | [MP4](https://www.youtube.com/watch?v=l3jHHBdSzgY&list=PLOLUar3XSz2P_4MxY4z0ut9-dMGDnpFPp&index=25) |
-| S3 - Fault Tolerance Overview| | NA | [MP4]() |
-| S3 - Fault Tolerance | | NA | [MP4]() |
-| Intel ISA Encode & Recover Demo ut and ub |  | NA | [MP4](https://www.youtube.com/watch?v=-QvE9BZPE0k&list=PLOLUar3XSz2P_4MxY4z0ut9-dMGDnpFPp&index=17) |
-| 3 Node Provisioning | | NA | [MP4]() |
-| Build Deploy per Task | | NA | [MP4]() |
-| Demo for Local CORTX Component Compilation using Docker Image | | NA | [MP4]() |
-| DNS RR | | NA | [MP4]() |
-| HARE hctl node start-stop | | NA | [MP4]() |
-| IOstat Collection Tool | | NA | [MP4]() |
-| RPC UT Demo Using Libafabric Transport |  | NA | [MP4]() |
+| S3 -Ceph and Splunk Usage | March 8| NA | [MP4](https://www.youtube.com/watch?v=2jsSbPWVN0s&list=PLOLUar3XSz2P_4MxY4z0ut9-dMGDnpFPp&index=24) |
+| S3 - M0KV Metadata Parsing Tool demo | March 8 | NA | [MP4](https://www.youtube.com/watch?v=l3jHHBdSzgY&list=PLOLUar3XSz2P_4MxY4z0ut9-dMGDnpFPp&index=25) |
+| S3 - Fault Tolerance Overview| April 22 | NA | [MP4]() |
+| S3 - Fault Tolerance | April 22 | NA | [MP4]() |
+| Intel ISA Encode & Recover Demo ut and ub | April 22| NA | [MP4](https://www.youtube.com/watch?v=-QvE9BZPE0k&list=PLOLUar3XSz2P_4MxY4z0ut9-dMGDnpFPp&index=17) |
+| 3 Node Provisioning | April 14 | NA | [MP4]() |
+| Build Deploy per Task | March 29 | NA | [MP4]() |
+| Demo for Local CORTX Component Compilation using Docker Image | March 29 | NA | [MP4]() |
+| DNS RR | March 29 | NA | [MP4]() |
+| HARE hctl node start-stop | March 8 | NA | [MP4]() |
+| IOstat Collection Tool | March 25 | NA | [MP4]() |
+| RPC UT Demo Using Libafabric Transport | March 8 | NA | [MP4]() |
