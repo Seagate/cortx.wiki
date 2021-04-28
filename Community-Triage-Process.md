@@ -51,7 +51,7 @@ Repos and areas to check
 | ----------- | ----------- | ----------- | ----------- |----------- |
 | main | https://github.com/Seagate/cortx/  | #general <br> #getting-started <br> #feedback <br> #random <br> #cortx-virtual machines <br> #cortx-dashboard  | https://github.com/Seagate/cortx/issues |https://github.com/Seagate/cortx/discussions |
 | s3server | https://github.com/Seagate/cortx-s3server | #cortx-s3 | https://github.com/Seagate/cortx-s3server/issues | https://github.com/Seagate/cortx-s3server/discussions |
-| motr | https://github.com/Seagate/motr | #cortx-motr <br> #cortx-motr-client | https://github.com/Seagate/cortx-motr/issues | https://github.com/Seagate/cortx-motr/discussions |
+| motr | https://github.com/Seagate/cortx-motr | #cortx-motr <br> #cortx-motr-client | https://github.com/Seagate/cortx-motr/issues | https://github.com/Seagate/cortx-motr/discussions |
 | management-portal | https://github.com/Seagate/cortx-management-portal | #cortx-manager | https://github.com/Seagate/cortx-management-portal/issues | https://github.com/Seagate/cortx-management-portal/discussions |
 | manager | https://github.com/Seagate/cortx-manager | #cortx-manager | https://github.com/Seagate/cortx-manager/issues | https://github.com/Seagate/cortx-manager/discussions |
 | monitor | https://github.com/Seagate/cortx-monitor| #cortx-manager | https://github.com/Seagate/cortx-monitor/issues | https://github.com/Seagate/cortx-monitor/discussions |
