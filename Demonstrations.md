@@ -1,9 +1,5 @@
 | Demonstrations | Date | Documents | Videos |
 | --- | --- | --- | --- |
-| **Labs** |  |  |  |
-| Puppet Demo | Feb 23  | NA | [MP4](https://www.youtube.com/watch?v=SM8qox4Hl1s&list=PLOLUar3XSz2P_4MxY4z0ut9-dMGDnpFPp&index=41) |
-| Jenkins Satellite Demo | Feb 23   | NA | [MP4](https://www.youtube.com/watch?v=L7NtXyhmDNE&list=PLOLUar3XSz2P_4MxY4z0ut9-dMGDnpFPp&index=40) |
-| EOS-SSC-Demo | Feb 23  | NA | [MP4](https://www.youtube.com/watch?v=u-sXf2X9vvQ&list=PLOLUar3XSz2P_4MxY4z0ut9-dMGDnpFPp&index=40) |
 | **Mini-Provisioner** |  |  |  |
 | Mini Provisioner Foundation | Feb 8  | NA | [MP4](https://www.youtube.com/watch?v=xgriJSL2xI0&list=PLOLUar3XSz2P_4MxY4z0ut9-dMGDnpFPp&index=16) |
 | Single VM CORTX HA Mini Provisoner | Feb 7  | NA | [MP4](https://www.youtube.com/watch?v=iYu2xreUlCE&list=PLOLUar3XSz2P_4MxY4z0ut9-dMGDnpFPp&index=31) |
@@ -65,3 +61,7 @@
 | DNS RR | March 29 | NA | [MP4]() |
 | IOstat Collection Tool | March 25 | NA | [MP4]() |
 | RPC UT Demo Using Libafabric Transport | March 8 | NA | [MP4]() |
+| **Labs** |  |  |  |
+| Puppet Demo | Feb 23  | NA | [MP4](https://www.youtube.com/watch?v=SM8qox4Hl1s&list=PLOLUar3XSz2P_4MxY4z0ut9-dMGDnpFPp&index=41) |
+| Jenkins Satellite Demo | Feb 23   | NA | [MP4](https://www.youtube.com/watch?v=L7NtXyhmDNE&list=PLOLUar3XSz2P_4MxY4z0ut9-dMGDnpFPp&index=40) |
+| EOS-SSC-Demo | Feb 23  | NA | [MP4](https://www.youtube.com/watch?v=u-sXf2X9vvQ&list=PLOLUar3XSz2P_4MxY4z0ut9-dMGDnpFPp&index=40) |
