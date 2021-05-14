@@ -3,7 +3,7 @@ This page provides information on the upcoming events for the CORTX community.
 
 | Session | Date | Presenter | Invite | 
 | ------ | ------ | ------ | ------ |
-| Motr Deep-Dive Session | May 13, 2021 | Nikita | [Invite](https://github.com/Seagate/cortx/blob/main/doc/meetings/Motr%20Deep%20Dive%20Sessions.ics)     |
+| Motr Deep-Dive Session | May 20, 2021 | Nikita | [Invite](https://github.com/Seagate/cortx/blob/main/doc/meetings/Motr%20Deep%20Dive%20Sessions.ics)     |
 | Demonstration of Installation, Configuration, and managing the Motr clusters | June 3, 2021 | Patrick Hession and Andriy Tkachuk | [Invite](https://github.com/Seagate/cortx/blob/main/doc/meetings/CORTX_Monthly_Meet_an_Architect_Series.ics)  |
 
 
