@@ -47,20 +47,20 @@ Distribution of responsibilities:
 Repos and areas to check 
 ==
 
-| Repo | Repo link | Slack channel | Issue link | Discussion link |
-| ----------- | ----------- | ----------- | ----------- |----------- |
-| main | https://github.com/Seagate/cortx/  | #general <br> #getting-started <br> #feedback <br> #random <br> #cortx-virtual machines <br> #cortx-dashboard  | https://github.com/Seagate/cortx/issues |https://github.com/Seagate/cortx/discussions |
-| s3server | https://github.com/Seagate/cortx-s3server | #cortx-s3 | https://github.com/Seagate/cortx-s3server/issues | https://github.com/Seagate/cortx-s3server/discussions |
-| motr | https://github.com/Seagate/cortx-motr | #cortx-motr <br> #cortx-motr-client | https://github.com/Seagate/cortx-motr/issues | https://github.com/Seagate/cortx-motr/discussions |
-| management-portal | https://github.com/Seagate/cortx-management-portal | #cortx-manager | https://github.com/Seagate/cortx-management-portal/issues | https://github.com/Seagate/cortx-management-portal/discussions |
-| manager | https://github.com/Seagate/cortx-manager | #cortx-manager | https://github.com/Seagate/cortx-manager/issues | https://github.com/Seagate/cortx-manager/discussions |
-| monitor | https://github.com/Seagate/cortx-monitor| #cortx-manager | https://github.com/Seagate/cortx-monitor/issues | https://github.com/Seagate/cortx-monitor/discussions |
-| ha | https://github.com/Seagate/cortx-ha| #cortx-ha| https://github.com/Seagate/cortx-ha/issues | https://github.com/Seagate/cortx-ha/discussions |
-| hare | https://github.com/Seagate/cortx-hare | #cortx-hare | https://github.com/Seagate/cortx-hare/issues | https://github.com/Seagate/cortx-hare/discussions |
-| posix | https://github.com/Seagate/cortx-posix | #cortx-posix | https://github.com/Seagate/cortx-posix/issues | https://github.com/Seagate/cortx-posix/discussions |
-| prvsnr | https://github.com/Seagate/cortx-prvsnr | #cortx-prvsnr | https://github.com/Seagate/cortx-prvsnr/issues | https://github.com/Seagate/cortx-prvsnr/discussions |
-| utils | https://github.com/Seagate/cortx-utils |  | https://github.com/Seagate/cortx-utils/issues | https://github.com/Seagate/cortx-utils/discussions |
-| experiments | https://github.com/Seagate/cortx-experiments |  | https://github.com/Seagate/cortx-experiments/issues | https://github.com/Seagate/cortx-experiments/discussions |
+| Repo | Repo link | Slack channel | Issue link | Discussion link | Pull Request link
+| ----------- | ----------- | ----------- | ----------- |----------- | ----------- |
+| main | https://github.com/Seagate/cortx/  | #general <br> #getting-started <br> #feedback <br> #random <br> #cortx-virtual machines <br> #cortx-dashboard  | https://github.com/Seagate/cortx/issues |https://github.com/Seagate/cortx/discussions | https://github.com/Seagate/cortx/pulls |
+| s3server | https://github.com/Seagate/cortx-s3server | #cortx-s3 | https://github.com/Seagate/cortx-s3server/issues | https://github.com/Seagate/cortx-s3server/discussions | https://github.com/Seagate/cortx-s3server/pulls |
+| motr | https://github.com/Seagate/cortx-motr | #cortx-motr <br> #cortx-motr-client | https://github.com/Seagate/cortx-motr/issues | https://github.com/Seagate/cortx-motr/discussions | https://github.com/Seagate/cortx-motr/pulls |
+| management-portal | https://github.com/Seagate/cortx-management-portal | #cortx-manager | https://github.com/Seagate/cortx-management-portal/issues | https://github.com/Seagate/cortx-management-portal/discussions | https://github.com/Seagate/cortx-management-portal/pulls |
+| manager | https://github.com/Seagate/cortx-manager | #cortx-manager | https://github.com/Seagate/cortx-manager/issues | https://github.com/Seagate/cortx-manager/discussions | https://github.com/Seagate/cortx-manager/pulls |
+| monitor | https://github.com/Seagate/cortx-monitor| #cortx-manager | https://github.com/Seagate/cortx-monitor/issues | https://github.com/Seagate/cortx-monitor/discussions | https://github.com/Seagate/cortx-monitor/pulls |
+| ha | https://github.com/Seagate/cortx-ha| #cortx-ha| https://github.com/Seagate/cortx-ha/issues | https://github.com/Seagate/cortx-ha/discussions | https://github.com/Seagate/cortx-ha/pulls |
+| hare | https://github.com/Seagate/cortx-hare | #cortx-hare | https://github.com/Seagate/cortx-hare/issues | https://github.com/Seagate/cortx-hare/discussions | https://github.com/Seagate/cortx-hare/pulls |
+| posix | https://github.com/Seagate/cortx-posix | #cortx-posix | https://github.com/Seagate/cortx-posix/issues | https://github.com/Seagate/cortx-posix/discussions | https://github.com/Seagate/cortx-posix/pulls |
+| prvsnr | https://github.com/Seagate/cortx-prvsnr | #cortx-prvsnr | https://github.com/Seagate/cortx-prvsnr/issues | https://github.com/Seagate/cortx-prvsnr/discussions | https://github.com/Seagate/cortx-prvsnr/pulls |
+| utils | https://github.com/Seagate/cortx-utils |  | https://github.com/Seagate/cortx-utils/issues | https://github.com/Seagate/cortx-utils/discussions | https://github.com/Seagate/cortx-utils/pulls |
+| experiments | https://github.com/Seagate/cortx-experiments |  | https://github.com/Seagate/cortx-experiments/issues | https://github.com/Seagate/cortx-experiments/discussions | https://github.com/Seagate/cortx-experiments |
 
 
 
