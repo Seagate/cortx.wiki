@@ -30,7 +30,7 @@ In that integration page you will need
 **Step 5:** Add the a link to the pull request of your submission on [Devpost.](https://devpost.com/)  
 
 ## Tips on creating an outstanding submission
-Want to ensure your submission is the best of the best? Here are a few tips on what we look for in an outstanding submission. 
+Want to ensure your submission is the best of the best? Watch this [video](https://www.youtube.com/watch?v=eGfzAYPRQgo) or read these tips on what we look for in an outstanding submission. 
 
 * A demonstrably working integration between CORTX and another system, tool, or platform that has high impact potential (e.g. a tool, system, or platform that is core to multiple industries or domains)
 * The integration should be submitted to the CORTX main repository on GitHub as a pull request. The pull request should also include written documentation which briefly defines the intention behind the integration and what it does, in addition to all necessary instructions and documentation. An outstanding pull request will include directions that are clear, accessible, and easily reproducible. The inclusion of relevant screenshots, expected outputs and/or common errors and what they mean is the mark of an exemplary submission.
