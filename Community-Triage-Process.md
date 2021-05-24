@@ -60,7 +60,7 @@ Repos and areas to check
 | posix | https://github.com/Seagate/cortx-posix | #cortx-posix | https://github.com/Seagate/cortx-posix/issues | https://github.com/Seagate/cortx-posix/discussions | https://github.com/Seagate/cortx-posix/pulls |
 | prvsnr | https://github.com/Seagate/cortx-prvsnr | #cortx-prvsnr | https://github.com/Seagate/cortx-prvsnr/issues | https://github.com/Seagate/cortx-prvsnr/discussions | https://github.com/Seagate/cortx-prvsnr/pulls |
 | utils | https://github.com/Seagate/cortx-utils |  | https://github.com/Seagate/cortx-utils/issues | https://github.com/Seagate/cortx-utils/discussions | https://github.com/Seagate/cortx-utils/pulls |
-| experiments | https://github.com/Seagate/cortx-experiments |  | https://github.com/Seagate/cortx-experiments/issues | https://github.com/Seagate/cortx-experiments/discussions | https://github.com/Seagate/cortx-experiments |
+| experiments | https://github.com/Seagate/cortx-experiments |  | https://github.com/Seagate/cortx-experiments/issues | https://github.com/Seagate/cortx-experiments/discussions | https://github.com/Seagate/cortx-experiments/pulls |
 
 
 
