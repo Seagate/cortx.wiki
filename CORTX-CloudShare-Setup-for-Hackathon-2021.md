@@ -1,6 +1,6 @@
 Here are instructions on how to setup your CORTX server in CloudShare for the hackathon.
 
-The Cloudshare environment gives you access to a CORTX instance running on a remote server with S3 credentials already preconfigured.
+The CloudShare environment gives you access to a CORTX instance running on a remote server with S3 credentials already preconfigured.
 
 In this walkthrough we will show you
 
