@@ -13,6 +13,8 @@ In this walkthrough we will show you
 **Pre-requisites:**  
 Before you start you should have received an e-mail from 'donotreply@cloudshare.com' like the one below which should have a subject line like 'Your virtual lab for "July 2021 CORTX Hackathon"'.  If you have not received an email like this, please let us know in slack and we will send you an invitation.
 
+![](https://user-images.githubusercontent.com/54765993/127180125-50004fbb-77dd-4d02-a993-529209b98c9a.png)
+
 ![](https://user-images.githubusercontent.com/950172/115115878-9e2c5080-9f4b-11eb-9f5b-ee67c73c9a9c.png)
 
 ---
