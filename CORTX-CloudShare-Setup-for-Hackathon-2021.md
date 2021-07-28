@@ -52,7 +52,11 @@ Now click on the 'cortx-va-1.0.3' tab and you should see a terminal window like 
 
 ![](https://user-images.githubusercontent.com/950172/115271592-58f65300-a0f2-11eb-846d-3f0100f44ab3.png)
 
-### Step 4: Perform a critical networking step by pasting this into the terminal window: `sudo route add default gw 192.168.2.1 ens33` (specifically what you are doing by the way is adding the default route to the gateway)
+### Step 4: Perform a critical networking step by pasting this into the terminal window: 
+
+```sudo route add default gw 192.168.2.1 ens33```
+
+(specifically what you are doing by the way is adding the default route to the gateway)
 
 _**Hint: To copy and paste use the virtual keyboard on the left-hand menu**_
 
