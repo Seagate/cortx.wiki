@@ -1,7 +1,7 @@
 **TLDR;** This document describes out community triage, how it works, who does it and what to expect. 
 Questions? justin.woo@seagate.com
 
-Triage members:  
+Triage members [Opensource Community]:  
 ===============
 * [Justin Woo](https://github.com/justinzw) 
 * [Patrick Hession](https://github.com/hessio) 
@@ -25,6 +25,9 @@ Process For Each Item Found:
 2. Report summary in #cortx-community-triage 
 3. Document it (if needed) to help the community not run into the same issue in the future
 4. Post a daily status (excluding weekends, holidays, PTO) in the [Slack cortx-community-triage channel](https://cortxcommunity.slack.com/archives/C01GTK6PHLG) (even if no issues were seen).
+5. Component gatekeepers consistently meet weekly or monthly to triage issues for their respective components
+    1. Running a Triage Meeting
+    2. Review Newly Created Open Issues
 
 Best Practices
 ==
@@ -35,16 +38,16 @@ Best Practices
 3. If someone complains about something, even if we disagree with them, then here is the best way to reply to that:
     1. Thanks for the feedback.  We will keep it in mind as we move forward.
 
-Distribution of responsibilities: 
+Distribution of responsibilities [Opensource]: 
 ==
-| Repo | Responsibility|
+| Repo | Documentation|
 | ----------- | ----------- |
 | main | Justin + Saumya |
 | motr + s3server | Patrick + Justin |
 | prvsnr + management-portal + manager + monitor + experiments | Justin + Mayur  |
 | ha + hare + utils + posix | Patrick + Mayur  |
 
-Repos and areas to check 
+Component repos and areas to check:
 ==
 
 | Repo | Repo link | Slack channel | Issue link | Discussion link | Pull Request link
