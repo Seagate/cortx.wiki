@@ -5,8 +5,7 @@ Triage members [Opensource Community]:
 ===============
 * [Justin Woo](https://github.com/justinzw) 
 * [Patrick Hession](https://github.com/hessio) 
-* [Saumya Sunder](https://github.com/Saumya-Sunder) 
-* [Mayur Gupta](https://github.com/TechWriter-Mayur)
+* [Rose Wambui](https://github.com/r-wambui) 
 * [Mukul Malhotra (L2)](https://github.com/mukul-seagate11)
 
 Each triage member should scan their areas of responsibility on a daily basis (excluding weekends, holidays, PTO) for any newly reported issues, questions, bugs, etc reported by our external community.  Note that our innersource community is part of our external community.  For each item found, each triage member should follow the below process.
