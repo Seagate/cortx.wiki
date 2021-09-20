@@ -41,10 +41,11 @@ Distribution of responsibilities [Opensource]:
 ==
 | Repo | Documentation|
 | ----------- | ----------- |
-| main | Justin + Saumya |
+| main | Justin + Rose |
 | motr + s3server | Patrick + Justin |
-| prvsnr + management-portal + manager + monitor + experiments | Justin + Mayur  |
-| ha + hare + utils + posix | Patrick + Mayur  |
+| prvsnr + management-portal + manager | Justin |
+| monitor + experiments | Rose |
+| ha + hare + utils + posix | Patrick |
 
 Component repos and areas to check:
 ==
