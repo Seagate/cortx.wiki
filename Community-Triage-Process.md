@@ -64,7 +64,7 @@ Component repos and areas to check:
 | prvsnr | https://github.com/Seagate/cortx-prvsnr | #cortx-prvsnr | https://github.com/Seagate/cortx-prvsnr/issues | https://github.com/Seagate/cortx-prvsnr/discussions | https://github.com/Seagate/cortx-prvsnr/pulls |
 | utils | https://github.com/Seagate/cortx-utils |  | https://github.com/Seagate/cortx-utils/issues | https://github.com/Seagate/cortx-utils/discussions | https://github.com/Seagate/cortx-utils/pulls |
 | experiments | https://github.com/Seagate/cortx-experiments |  | https://github.com/Seagate/cortx-experiments/issues | https://github.com/Seagate/cortx-experiments/discussions | https://github.com/Seagate/cortx-experiments/pulls |
-| multisite | https://github.com/Seagate/cortx-multisite |  | https://github.com/Seagate/cortx-multisite/issues | https://github.com/Seagate/cortx-multisite/discussions | https://github.com/Seagate/cortx-multisite/pulls |
+| multisite | https://github.com/Seagate/cortx-multisite |  | https://github.com/Seagate/cortx-multisite/issues | N/A | https://github.com/Seagate/cortx-multisite/pulls |
 
 
 
