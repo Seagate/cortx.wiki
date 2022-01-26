@@ -66,7 +66,7 @@ Component repos and areas to check:
 | experiments | https://github.com/Seagate/cortx-experiments | #cortx-experiments | https://github.com/Seagate/cortx-experiments/issues | https://github.com/Seagate/cortx-experiments/discussions | https://github.com/Seagate/cortx-experiments/pulls |
 | multisite | https://github.com/Seagate/cortx-multisite | #cortx-multisite | https://github.com/Seagate/cortx-multisite/issues | N/A | https://github.com/Seagate/cortx-multisite/pulls |
 | RGW | https://github.com/Seagate/cortx-rgw | #cortx-rgw | https://github.com/Seagate/cortx-rgw/issues | N/A | https://github.com/Seagate/cortx-rgw/pulls | 
-| k8s | https://github.com/Seagate/cortx-k8s | #cortx-k8s | https://github.com/Seagate/cortx-k8s/issues | https://github.com/Seagate/cortx-k8s/discussions | https://github.com/Seagate/cortx-rgw/pulls |
+| k8s | https://github.com/Seagate/cortx-k8s | #cortx-k8s | https://github.com/Seagate/cortx-k8s/issues | https://github.com/Seagate/cortx-k8s/discussions | https://github.com/Seagate/cortx-k8s/pulls |
 
 
 
