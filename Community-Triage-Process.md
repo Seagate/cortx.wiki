@@ -70,8 +70,8 @@ Component repos and areas to check:
 | cortx-motr-galois | https://github.com/Seagate/cortx-motr-galois | N/A | https://github.com/Seagate/cortx-motr-galois/issues |  | https://github.com/Seagate/cortx-motr-galois/pulls |
 | seagate-tools | https://github.com/Seagate/seagate-tools | N/A | https://github.com/Seagate/seagate-tools/issues |  | https://github.com/Seagate/seagate-tools/pulls |
 | s3-bench | https://github.com/Seagate/s3bench | N/A | https://github.com/Seagate/s3bench/issues | https://github.com/Seagate/s3bench/discussions | https://github.com/Seagate/s3bench/pulls |
-| s3-bench | https://github.com/Seagate/cortx-test | N/A | https://github.com/Seagate/cortx-test/issues |  | https://github.com/Seagate/cortx-test/pulls |
-
+| cortx-test | https://github.com/Seagate/cortx-test | N/A | https://github.com/Seagate/cortx-test/issues |  | https://github.com/Seagate/cortx-test/pulls |
+| cortx-rgw-integration | https://github.com/Seagate/cortx-rgw-integration | N/A | https://github.com/Seagate/cortx-rgw-integration/issues |  | https://github.com/Seagate/cortx-rgw-integration/pulls |
 
 
 
