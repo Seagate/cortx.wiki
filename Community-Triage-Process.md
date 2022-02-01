@@ -67,7 +67,10 @@ Component repos and areas to check:
 | k8s | https://github.com/Seagate/cortx-k8s | #cortx-k8s | https://github.com/Seagate/cortx-k8s/issues | https://github.com/Seagate/cortx-k8s/discussions | https://github.com/Seagate/cortx-k8s/pulls |
 | cortx-re | https://github.com/Seagate/cortx-re | N/A | https://github.com/Seagate/cortx-re/issues | https://github.com/Seagate/cortx-re/discussions | https://github.com/Seagate/cortx-re/pulls |
 | py-utils | https://github.com/Seagate/cortx-py-utils | N/A | https://github.com/Seagate/cortx-py-utils/issues |  | https://github.com/Seagate/cortx-py-utils/pulls |
-
+| cortx-motr-galois | https://github.com/Seagate/cortx-motr-galois | N/A | https://github.com/Seagate/cortx-motr-galois/issues |  | https://github.com/Seagate/cortx-motr-galois/pulls |
+| seagate-tools | https://github.com/Seagate/seagate-tools | N/A | https://github.com/Seagate/seagate-tools/issues |  | https://github.com/Seagate/seagate-tools/pulls |
+| s3-bench | https://github.com/Seagate/s3bench | N/A | https://github.com/Seagate/s3bench/issues | https://github.com/Seagate/s3bench/discussions | https://github.com/Seagate/s3bench/pulls |
+| s3-bench | https://github.com/Seagate/cortx-test | N/A | https://github.com/Seagate/cortx-test/issues |  | https://github.com/Seagate/cortx-test/pulls |
 
 
 
