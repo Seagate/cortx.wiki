@@ -21,10 +21,8 @@ Process For Each Item Found:
      3. Stay on the issue until it’s closed 
      4. If necessary, engage a member of the engineering team to help.  Continue to stay on to make sure that person properly and expeditiously handles the issue.  Officially, Mukul Malhotra provides L2 support for us.
      4. If it requires more than 4 hours of support then make sure issue is in github project-board and properly assigned and updated. 
-2. Report summary in #cortx-community-triage 
-3. Document it (if needed) to help the community not run into the same issue in the future
-4. Post a daily status (excluding weekends, holidays, PTO) in the [Slack cortx-community-triage channel](https://cortxcommunity.slack.com/archives/C01GTK6PHLG) (even if no issues were seen).
-5. Component gatekeepers consistently meet weekly or monthly to triage issues for their respective components
+2. Document it (if needed) to help the community not run into the same issue in the future
+3. Component gatekeepers consistently meet weekly or monthly to triage issues for their respective components
     1. Running a Triage Meeting
     2. Review Newly Created Open Issues
 
@@ -67,7 +65,7 @@ Component repos and areas to check:
 | multisite | https://github.com/Seagate/cortx-multisite | #cortx-multisite | https://github.com/Seagate/cortx-multisite/issues | N/A | https://github.com/Seagate/cortx-multisite/pulls |
 | RGW | https://github.com/Seagate/cortx-rgw | #cortx-rgw | https://github.com/Seagate/cortx-rgw/issues | N/A | https://github.com/Seagate/cortx-rgw/pulls | 
 | k8s | https://github.com/Seagate/cortx-k8s | #cortx-k8s | https://github.com/Seagate/cortx-k8s/issues | https://github.com/Seagate/cortx-k8s/discussions | https://github.com/Seagate/cortx-k8s/pulls |
-
+| k8s | https://github.com/Seagate/cortx-k8s | #cortx-k8s | https://github.com/Seagate/cortx-k8s/issues | https://github.com/Seagate/cortx-k8s/discussions | https://github.com/Seagate/cortx-k8s/pulls |
 
 
 
