@@ -65,7 +65,9 @@ Component repos and areas to check:
 | multisite | https://github.com/Seagate/cortx-multisite | #cortx-multisite | https://github.com/Seagate/cortx-multisite/issues | N/A | https://github.com/Seagate/cortx-multisite/pulls |
 | RGW | https://github.com/Seagate/cortx-rgw | #cortx-rgw | https://github.com/Seagate/cortx-rgw/issues | N/A | https://github.com/Seagate/cortx-rgw/pulls | 
 | k8s | https://github.com/Seagate/cortx-k8s | #cortx-k8s | https://github.com/Seagate/cortx-k8s/issues | https://github.com/Seagate/cortx-k8s/discussions | https://github.com/Seagate/cortx-k8s/pulls |
-| k8s | https://github.com/Seagate/cortx-k8s | #cortx-k8s | https://github.com/Seagate/cortx-k8s/issues | https://github.com/Seagate/cortx-k8s/discussions | https://github.com/Seagate/cortx-k8s/pulls |
+| cortx-re | https://github.com/Seagate/cortx-re | N/A | https://github.com/Seagate/cortx-re/issues | https://github.com/Seagate/cortx-re/discussions | https://github.com/Seagate/cortx-re/pulls |
+| py-utils | https://github.com/Seagate/cortx-py-utils | N/A | https://github.com/Seagate/cortx-py-utils/issues |  | https://github.com/Seagate/cortx-py-utils/pulls |
+
 
 
 
