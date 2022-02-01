@@ -1,5 +1,5 @@
 **TLDR;** This document describes out community triage, how it works, who does it and what to expect. 
-Questions? justin.woo@seagate.com
+Questions? justin.woo@seagate.com and patrick.hession@seagate.com
 
 Triage members [Opensource Community]:  
 ===============
@@ -8,11 +8,11 @@ Triage members [Opensource Community]:
 * [Rose Wambui](https://github.com/r-wambui) 
 * [Mukul Malhotra (L2)](https://github.com/mukul-seagate11)
 
-Each triage member should scan their areas of responsibility on a daily basis (excluding weekends, holidays, PTO) for any newly reported issues, questions, bugs, etc reported by our external community.  Note that our innersource community is part of our external community.  For each item found, each triage member should follow the below process.
+Each triage member should scan their areas of responsibility (you can see who is covering each repo [here](https://seagate-systems.atlassian.net/wiki/spaces/PRIVATECOR/pages/281903239/Roles)) on a daily basis (excluding weekends, holidays, PTO) for any newly reported issues, questions, bugs, etc reported by our external community. Note that our innersource community is part of our external community.  For each item found, each triage member should follow the below process.
 
 Process For Each Item Found: 
 ===============
-0. If the item was reported by a known member of the Seagate CORTX team, then it can be ignored.  Otherwise, continue to Step 1.
+     0. If the item was reported by a known member of the Seagate CORTX team, then it can be ignored.  Otherwise, continue to Step 1.
      1. To help identify whether the person is a member of the Seagate CORTX team, the [cortx_people.py script](/Seagate/cortx/blob/main/metrics/cortx_people.py) can be used.
      2. If the identify of the member cannot be identified, then continue to Step 1.
 1. If the problem has not already been resolved by someone outside the triage team. 
