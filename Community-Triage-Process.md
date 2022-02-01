@@ -12,7 +12,7 @@ Each triage member should scan their areas of responsibility (you can see who is
 
 Process For Each Item Found: 
 ===============
-     0. If the item was reported by a known member of the Seagate CORTX team, then it can be ignored.  Otherwise, continue to Step 1.
+0. If the item was reported by a known member of the Seagate CORTX team, then it can be ignored.  Otherwise, continue to Step 1.
      1. To help identify whether the person is a member of the Seagate CORTX team, the [cortx_people.py script](/Seagate/cortx/blob/main/metrics/cortx_people.py) can be used.
      2. If the identify of the member cannot be identified, then continue to Step 1.
 1. If the problem has not already been resolved by someone outside the triage team. 
