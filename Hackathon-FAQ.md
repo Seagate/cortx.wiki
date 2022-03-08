@@ -28,7 +28,7 @@ Yes! CORTX is S3 compatible, so you can program to the standard S3 interface. Th
 
 ### I am a Go Developer, can I participate? 
 
-Yes! You can find links to CORTX Go Bindings [here](https://github.com/Seagate/cortx-motr/tree/main/bindings/go).
+Yes!  There are two ways to do so. You can use the standard S3 protocol and connect using a Go S3 client such as [this one](https://pkg.go.dev/github.com/aws/aws-sdk-go/service/s3), or you can use a Go binding that connects to our lower-level  Motr interface. See the question below for more details.
 
 ### Is CORTX S3 compatible?
 
