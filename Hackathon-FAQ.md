@@ -32,7 +32,7 @@ Yes!  There are two ways to do so. You can use the standard S3 protocol and conn
 
 ### Is CORTX S3 compatible?
 
-Yes, CORTX is S3 compatible! The specific CORTX S3 compatibility is listed [here](https://github.com/Seagate/cortx-s3server/blob/main/docs/s3-supported-api.md).
+Yes, CORTX is S3 compatible! Currently CORTX is using the RADOS Gateway S3 layer. More details can be found in our [RGW repository](https://github.com/Seagate/cortx-rgw).  
 
 ### I’m interested in building an integration directly with Motr, but I’m finding the Motr interface a bit challenging. What can I do?
 
