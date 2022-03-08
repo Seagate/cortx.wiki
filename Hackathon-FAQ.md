@@ -46,7 +46,7 @@ Some resources that might be useful to help understand the Motr interface:
 *   A collection of example [Motr client applications](https://github.com/Seagate/cortx-motr-apps)
 *   An example Motr application using the [key-value functions](https://github.com/Seagate/cortx-motr/blob/main/doc/motr-developer-guide.md)
 *   A slightly simpler version of the [Motr interface written in Go](https://github.com/Seagate/cortx-motr/tree/main/bindings/go)
-*   Motr includes a publishing-subscribe mechanism called [FDMI] (https://github.com/Seagate/cortx-motr/blob/main/fdmi/plugins/motr-fdmi-app.md) which can be used to create integrations which perform work when specified events happen (such as a new object being created matching a particular prefix).
+*   Motr includes a publishing-subscribe mechanism called [FDMI](https://github.com/Seagate/cortx-motr/blob/main/fdmi/plugins/motr-fdmi-app.md) which can be used to create integrations which perform work when specified events happen (such as a new object being created matching a particular prefix).
 
 ### How can I install CORTX on my own pc/server (not a VM)?
 
