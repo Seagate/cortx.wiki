@@ -41,13 +41,21 @@ A great integration will demonstrate moving, storing, and/or activating data at 
 <tr><td><a href="https://tealium.com/">Tealium&nbsp;</a></td><td>Data Insights</td></tr>
 
 <tr><td><a href="https://segment.com/">Segment&nbsp;</a></td><td>Data Collection </td></tr>
-<tr><td><a href="https://www.apex.ai/apex-os">Apex.AI&nbsp;</a></td><td> Self Driving car os</td></tr>
+<tr><td><a href="https://www.apex.ai/apex-os">Apex.AI&nbsp;</a></td><td> Self-driving Car OS </td></tr>
 
+<tr><td><a href="https://www.ros.org/">ROS&nbsp;</a></td><td>Robotics </td></tr>
+<tr><td><a href="https://foxglove.dev/">Foxglove&nbsp;</a></td><td> Robotics </td></tr>
 
+<tr><td><a href="https://core.telegram.org/">Telegram&nbsp;</a></td><td>Chat and Chatbots </td></tr>
+<tr><td><a href="https://www.twilio.com/">Twilio&nbsp;</a></td><td> Communication API </td></tr>
 
+<tr><td><a href="https://developer.oculus.com/">Oculus&nbsp;</a></td><td>Virtual Reality </td></tr>
+<tr><td><a href="https://www.cockroachlabs.com/">CockroachDB&nbsp;</a></td><td> Use Motr KV as a backend</td></tr>
 
+<tr><td><a href="https://clickhouse.com/">ClickHouse&nbsp;</a></td><td>Columnar DB with S3 backend </td></tr>
+<tr><td><a href="https://linbit.com/linstor/">LINBIT Linster&nbsp;</a></td><td>Software-defined storage </td></tr>
 
-
+<tr><td><a href="https://www.kasten.io/">Kasten K10&nbsp;</a></td><td>Data management platform</td></tr>
 
 </tbody></table>
 
