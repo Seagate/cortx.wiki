@@ -55,7 +55,8 @@ Some resources that might be useful to help understand the Motr interface:
 
 ### How can I create a ‘CORTX cluster’ (multiple servers or multiple VMs) to provide at-scale integrations? 
 
-Thanks for your interest! For this challenge, please note that showing how to integrate CORTX with complementary technologies can be just as clearly demonstrated using a single node CORTX as it can be with a multi-node CORTX. We are currently working on improving our documentation and support, including for more ambitious projects like running CORTX at scale, so we do not recommend attempting to set up a CORTX cluster for this challenge. However, if you’d like to build at-scale integrations, you can do so by using Motr, the underlying object store. It can be run at scale using these [instructions.](https://github.com/Seagate/cortx-motr/wiki/Build-Motr-from-Source-in-a-Cluster)
+Thanks for your interest! For this challenge, please note that showing how to integrate CORTX with complementary technologies can be just as clearly demonstrated using a single node CORTX as it can be with a multi-node CORTX. 
+If you do want to run a multi-node cluster, it is possible to do so via Kubernetes. Please refer to our [K8s repository](https://github.com/Seagate/cortx-k8s) for more information. 
 
 ### The VM does not survive a reboot—what should I do?
 
