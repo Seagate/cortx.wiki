@@ -50,7 +50,7 @@ Some resources that might be useful to help understand the Motr interface:
 
 ### How can I install CORTX on my own pc/server (not a VM)?
 
-We’re excited that you want to run CORTX on bare metal. Running CORTX natively requires CentOS 7.7.1908. If you would like to attempt this, please see [these instructions](https://github.com/Seagate/cortx/blob/main/doc/scaleout/README.rst). However, this is still in progress and it is currently unsupported. It is highly recommended that you either use Cloudshare, or, if you are trying to earn those extra points for standing up your own instance of CORTX, to install and run the VM image we have provided. You can do so by going here and following [these instructions](https://github.com/Seagate/cortx/blob/main/doc/CORTX_on_Open_Virtual_Appliance.rst).
+*   We’re excited that you want to run CORTX on bare metal. Currently, you can run [Motr](https://github.com/Seagate/cortx-motr/blob/main/doc/Quick-Start-Guide.rst) on bare metal, or you can run CORTX via Kubernetes on either a single node or across a cluster. You can also run CORTX via [Minikube](https://github.com/alfhad/cortx-k8s/blob/issue-89/doc/cortx-minikube-k8s-installation.md) or on [AWS]( ). 
 *   If you do decide to stand up you own instance of CORTX, whether natively or via the provided VM image, please let us know if you run into any trouble. CORTX is an ever-evolving project, meant to work across as many systems as possible, so we are very interested in hearing about and learning from your experience.
 
 ### How can I create a ‘CORTX cluster’ (multiple servers or multiple VMs) to provide at-scale integrations? 
