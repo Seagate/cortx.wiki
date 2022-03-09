@@ -17,7 +17,25 @@ More integrations mean that CORTX can be tested under a larger variety of condit
 
 A great integration will demonstrate moving, storing, and/or activating data at scale, and include all the requested submission elements, including a pull request on Github, easy to follow documentation/instructions, and a concept and demo video. The wider an integration reaches – the more useful it is across a variety of data workloads and domains- the better! Unsure what to build or looking for inspiration? Here’s a non-exhaustive list of integrations we would love to see:
 
-<table><tbody><tr><td><a href="https://www.elastic.co/elasticsearch/service">Elasticsearch&nbsp;</a></td><td>Search &amp; Analytics</td></tr><tr><td><a href="https://pytorch.org/">pyTorch&nbsp;</a></td><td>Machine Learning</td></tr><tr><td><a href="http://kafka.apache.org/">Apache Kafka</a>&nbsp;</td><td>Stream Processing</td></tr><tr><td><a href="https://spark.apache.org/">Apache Spark</a></td><td>Spark Analytics</td></tr><tr><td><a href="https://ipfs.io/">IPFS&nbsp;</a></td><td>P2P File Share</td></tr><tr><td><a href="https://prestodb.io/">Presto</a></td><td>Query Engine</td></tr><tr><td><a href="https://greenplum.org/">Greenplum</a></td><td>Analytics</td></tr><tr><td><a href="https://greenplum.org/">Restic&nbsp;</a></td><td>Backup</td></tr><tr><td><a href="https://www.videoexpertsgroup.com/">VXG&nbsp;</a></td><td>VSaaS</td></tr><tr><td><a href="https://datadobi.com/migrate/">dataobi&nbsp;</a></td><td>Data Migration</td></tr><tr><td><a href="https://grafana.com/">Grafana&nbsp;</a></td><td>Dashboard</td></tr><tr><td><a href="https://www.h2o.ai/">H2O.ai&nbsp;</a></td><td>Machine Learning</td></tr><tr><td><a href="https://traefik.io/traefik/">Traefik&nbsp;</a></td><td>Reverse Proxy / Load Balancer</td></tr><tr><td><a href="https://developer.amazon.com/en-US/alexa/devices/alexa-built-in">Alexa&nbsp;</a></td><td>Voice</td></tr><tr><td><a href="https://github.com/hpc/ior">IOR&nbsp;</a></td><td>HPC Benchmark</td></tr><tr><td><a href="https://www.humio.com/">Humio&nbsp;</a></td><td>Log management</td></tr><tr><td><a href="https://videoloft.com/">Video Loft</a></td><td>&nbsp;VsaaS</td></tr><tr><td><a href="https://www.tensorflow.org/">Tensorflow&nbsp;</a></td><td>Machine Learning</td></tr><tr><td><a href="https://prometheus.io/">Prometheus&nbsp;</a></td><td>Monitoring</td></tr><tr><td><a href="https://github.com/axboe/fio">FIO&nbsp;</a></td><td>Benchmark</td></tr></tbody></table>
+<table><tbody>
+<tr><td><a href="https://www.elastic.co/elasticsearch/service">Elasticsearch&nbsp;</a></td><td>Search &amp; Analytics</td></tr>
+<tr><td><a href="https://pytorch.org/">pyTorch&nbsp;</a></td><td>Machine Learning</td></tr>
+<tr><td><a href="http://kafka.apache.org/">Apache Kafka</a>&nbsp;</td><td>Stream Processing</td> </tr>
+<tr><td><a href="https://prestodb.io/">Presto</a></td><td>Query Engine</td></tr>
+<tr><td><a href="https://greenplum.org/">Greenplum</a></td><td>Analytics</td></tr>
+<tr><td><a href="https://www.videoexpertsgroup.com/">VXG</a></td><td>VSaaS</td></tr>
+<tr><td><a href="https://www.videoexpertsgroup.com/">VXG&nbsp;</a></td><td>VSaaS</td></tr>
+<tr><td><a href="https://datadobi.com/migrate/">dataobi&nbsp;</a></td><td>Data Migration</td></tr>
+<tr><td><a href="https://grafana.com/">Grafana&nbsp;</a></td><td>Dashboard</td></tr>
+<tr><td><a href="https://www.h2o.ai/">H2O.ai&nbsp;</a></td><td>Machine Learning</td></tr>
+<tr><td><a href="https://traefik.io/traefik/">Traefik&nbsp;</a></td><td>Reverse Proxy / Load Balancer</td></tr>
+<tr><td><a href="https://developer.amazon.com/en-US/alexa/devices/alexa-built-in">Alexa&nbsp;</a></td><td>Voice</td></tr>
+<tr><td><a href="https://github.com/hpc/ior">IOR&nbsp;</a></td><td>HPC Benchmark</td></tr>
+<tr><td><a href="https://www.humio.com/">Humio&nbsp;</a></td><td>Log management</td></tr>
+<tr><td><a href="https://videoloft.com/">Video Loft</a></td><td>&nbsp;VsaaS</td></tr>
+<tr><td><a href="https://www.tensorflow.org/">Tensorflow&nbsp;</a></td><td>Machine Learning</td></tr>
+<tr><td><a href="https://prometheus.io/">Prometheus&nbsp;</a></td><td>Monitoring</td></tr>
+<tr><td><a href="https://github.com/axboe/fio">FIO&nbsp;</a></td><td>Benchmark</td></tr></tbody></table>
 
 ### Is CORTX deployable using Kubernetes? 
 Yes, it is possible to deploy CORTX using Kubernetes! Please refer to [our K8s repository](https://github.com/Seagate/cortx-k8s) for more information and deployment instructions. 
