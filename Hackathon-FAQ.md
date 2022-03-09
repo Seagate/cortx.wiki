@@ -24,18 +24,32 @@ A great integration will demonstrate moving, storing, and/or activating data at 
 <tr><td><a href="https://prestodb.io/">Presto</a></td><td>Query Engine</td></tr>
 <tr><td><a href="https://greenplum.org/">Greenplum</a></td><td>Analytics</td></tr>
 <tr><td><a href="https://www.videoexpertsgroup.com/">VXG</a></td><td>VSaaS</td></tr>
-<tr><td><a href="https://www.videoexpertsgroup.com/">VXG&nbsp;</a></td><td>VSaaS</td></tr>
 <tr><td><a href="https://datadobi.com/migrate/">dataobi&nbsp;</a></td><td>Data Migration</td></tr>
-<tr><td><a href="https://grafana.com/">Grafana&nbsp;</a></td><td>Dashboard</td></tr>
-<tr><td><a href="https://www.h2o.ai/">H2O.ai&nbsp;</a></td><td>Machine Learning</td></tr>
 <tr><td><a href="https://traefik.io/traefik/">Traefik&nbsp;</a></td><td>Reverse Proxy / Load Balancer</td></tr>
 <tr><td><a href="https://developer.amazon.com/en-US/alexa/devices/alexa-built-in">Alexa&nbsp;</a></td><td>Voice</td></tr>
 <tr><td><a href="https://github.com/hpc/ior">IOR&nbsp;</a></td><td>HPC Benchmark</td></tr>
 <tr><td><a href="https://www.humio.com/">Humio&nbsp;</a></td><td>Log management</td></tr>
 <tr><td><a href="https://videoloft.com/">Video Loft</a></td><td>&nbsp;VsaaS</td></tr>
 <tr><td><a href="https://www.tensorflow.org/">Tensorflow&nbsp;</a></td><td>Machine Learning</td></tr>
-<tr><td><a href="https://prometheus.io/">Prometheus&nbsp;</a></td><td>Monitoring</td></tr>
-<tr><td><a href="https://github.com/axboe/fio">FIO&nbsp;</a></td><td>Benchmark</td></tr></tbody></table>
+<tr><td><a href="https://www.veeam.com/">Veeam&nbsp;</a></td><td>Data Backup</td></tr>
+<tr><td><a href="https://hadoop.apache.org/">Apache Hadoop&nbsp;</a></td><td>Distributed Computing</td></tr>
+
+<tr><td><a href="https://www.zmanda.com/">Zmanda&nbsp;</a></td><td>Cloud Backup</td></tr>
+<tr><td><a href="https://www.backblaze.com/">Backblaze&nbsp;</a></td><td>Cloud Backup</td></tr>
+
+<tr><td><a href="https://www.logiq.ai/integrations/">LOGI.AIQ&nbsp;</a></td><td>Logging/td></tr>
+<tr><td><a href="https://tealium.com/">Tealium&nbsp;</a></td><td>Data Insights</td></tr>
+
+<tr><td><a href="https://segment.com/">Segment&nbsp;</a></td><td>Data Collection </td></tr>
+<tr><td><a href="https://www.apex.ai/apex-os">Apex.AI&nbsp;</a></td><td> Self Driving car os</td></tr>
+
+
+
+
+
+
+
+</tbody></table>
 
 ### Is CORTX deployable using Kubernetes? 
 Yes, it is possible to deploy CORTX using Kubernetes! Please refer to [our K8s repository](https://github.com/Seagate/cortx-k8s) for more information and deployment instructions. 
