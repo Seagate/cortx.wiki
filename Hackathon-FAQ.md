@@ -34,10 +34,10 @@ A great integration will demonstrate moving, storing, and/or activating data at 
 <tr><td><a href="https://www.veeam.com/">Veeam&nbsp;</a></td><td>Data Backup</td></tr>
 <tr><td><a href="https://hadoop.apache.org/">Apache Hadoop&nbsp;</a></td><td>Distributed Computing</td></tr>
 
-<tr><td><a href="https://www.zmanda.com/">Zmanda&nbsp;</a></td><td>Cloud Backup</td></tr>
-<tr><td><a href="https://www.backblaze.com/">Backblaze&nbsp;</a></td><td>Cloud Backup</td></tr>
+<tr><td><a href="">Zmanda&nbsp;</a></td><td>Cloud Backup</td></tr>
+<tr><td><a href="">Backblaze&nbsp;</a></td><td>Cloud Backup</td></tr>
 
-<tr><td><a href="https://www.logiq.ai/integrations/">LOGI.AIQ&nbsp;</a></td><td>Logging </td></tr>
+<tr><td><a href="https://www.logiq.ai/integrations/">LOGI.AI&nbsp;</a></td><td>Logging </td></tr>
 <tr><td><a href="https://tealium.com/">Tealium&nbsp;</a></td><td>Data Insights</td></tr>
 
 <tr><td><a href="https://segment.com/">Segment&nbsp;</a></td><td>Data Collection </td></tr>
