@@ -3,7 +3,6 @@ Questions? justin.woo@seagate.com and patrick.hession@seagate.com
 
 Triage members [Opensource Community]:  
 ===============
-* [Justin Woo](https://github.com/justinzw) 
 * [Patrick Hession](https://github.com/hessio) 
 * [Rose Wambui](https://github.com/r-wambui) 
 * [Mukul Malhotra (L2)](https://github.com/mukul-seagate11)
@@ -39,10 +38,10 @@ Distribution of responsibilities [Opensource]:
 ==
 | Repo | Documentation|
 | ----------- | ----------- |
-| main | Justin + Rose |
-| motr + s3server | Patrick + Justin |
-| prvsnr + management-portal + manager | Justin |
-| monitor + experiments | Rose |
+| main | Rose |
+| motr | Rose |
+| prvsnr + management-portal + manager | Patrick |
+| monitor + experiments | Patrick |
 | ha + hare + utils + posix | Patrick |
 
 Component repos and areas to check:
@@ -51,7 +50,6 @@ Component repos and areas to check:
 | Repo | Repo link | Slack channel | Issue link | Discussion link | Pull Request link
 | ----------- | ----------- | ----------- | ----------- |----------- | ----------- |
 | main | https://github.com/Seagate/cortx/  | #general <br> #getting-started <br> #feedback <br> #random <br> #cortx-virtual machines <br> #cortx-dashboard  | https://github.com/Seagate/cortx/issues |https://github.com/Seagate/cortx/discussions | https://github.com/Seagate/cortx/pulls |
-| s3server | https://github.com/Seagate/cortx-s3server | #cortx-s3 | https://github.com/Seagate/cortx-s3server/issues | https://github.com/Seagate/cortx-s3server/discussions | https://github.com/Seagate/cortx-s3server/pulls |
 | motr | https://github.com/Seagate/cortx-motr | #cortx-motr <br> #cortx-motr-client | https://github.com/Seagate/cortx-motr/issues | https://github.com/Seagate/cortx-motr/discussions | https://github.com/Seagate/cortx-motr/pulls |
 | management-portal | https://github.com/Seagate/cortx-management-portal | #cortx-manager | https://github.com/Seagate/cortx-management-portal/issues | https://github.com/Seagate/cortx-management-portal/discussions | https://github.com/Seagate/cortx-management-portal/pulls |
 | manager | https://github.com/Seagate/cortx-manager | #cortx-manager | https://github.com/Seagate/cortx-manager/issues | https://github.com/Seagate/cortx-manager/discussions | https://github.com/Seagate/cortx-manager/pulls |
@@ -66,7 +64,6 @@ Component repos and areas to check:
 | RGW | https://github.com/Seagate/cortx-rgw | #cortx-rgw | https://github.com/Seagate/cortx-rgw/issues | N/A | https://github.com/Seagate/cortx-rgw/pulls | 
 | k8s | https://github.com/Seagate/cortx-k8s | #cortx-k8s | https://github.com/Seagate/cortx-k8s/issues | https://github.com/Seagate/cortx-k8s/discussions | https://github.com/Seagate/cortx-k8s/pulls |
 | cortx-re | https://github.com/Seagate/cortx-re | N/A | https://github.com/Seagate/cortx-re/issues | https://github.com/Seagate/cortx-re/discussions | https://github.com/Seagate/cortx-re/pulls |
-| py-utils | https://github.com/Seagate/cortx-py-utils | N/A | https://github.com/Seagate/cortx-py-utils/issues |  | https://github.com/Seagate/cortx-py-utils/pulls |
 | cortx-motr-galois | https://github.com/Seagate/cortx-motr-galois | N/A | https://github.com/Seagate/cortx-motr-galois/issues |  | https://github.com/Seagate/cortx-motr-galois/pulls |
 | seagate-tools | https://github.com/Seagate/seagate-tools | N/A | https://github.com/Seagate/seagate-tools/issues |  | https://github.com/Seagate/seagate-tools/pulls |
 | s3-bench | https://github.com/Seagate/s3bench | N/A | https://github.com/Seagate/s3bench/issues | https://github.com/Seagate/s3bench/discussions | https://github.com/Seagate/s3bench/pulls |
