@@ -42,7 +42,7 @@ Distribution of responsibilities [Opensource]:
 | motr | Rose |
 | prvsnr + management-portal + manager | Patrick |
 | monitor + experiments | Patrick |
-| ha + hare + utils + posix | Patrick |
+| ha + hare + utils | Patrick |
 
 Component repos and areas to check:
 ==
@@ -56,7 +56,6 @@ Component repos and areas to check:
 | monitor | https://github.com/Seagate/cortx-monitor| #cortx-manager | https://github.com/Seagate/cortx-monitor/issues | https://github.com/Seagate/cortx-monitor/discussions | https://github.com/Seagate/cortx-monitor/pulls |
 | ha | https://github.com/Seagate/cortx-ha| #cortx-ha| https://github.com/Seagate/cortx-ha/issues | https://github.com/Seagate/cortx-ha/discussions | https://github.com/Seagate/cortx-ha/pulls |
 | hare | https://github.com/Seagate/cortx-hare | #cortx-hare | https://github.com/Seagate/cortx-hare/issues | https://github.com/Seagate/cortx-hare/discussions | https://github.com/Seagate/cortx-hare/pulls |
-| posix | https://github.com/Seagate/cortx-posix | #cortx-posix | https://github.com/Seagate/cortx-posix/issues | https://github.com/Seagate/cortx-posix/discussions | https://github.com/Seagate/cortx-posix/pulls |
 | prvsnr | https://github.com/Seagate/cortx-prvsnr | #cortx-prvsnr | https://github.com/Seagate/cortx-prvsnr/issues | https://github.com/Seagate/cortx-prvsnr/discussions | https://github.com/Seagate/cortx-prvsnr/pulls |
 | utils | https://github.com/Seagate/cortx-utils | #cortx-utils | https://github.com/Seagate/cortx-utils/issues | https://github.com/Seagate/cortx-utils/discussions | https://github.com/Seagate/cortx-utils/pulls |
 | experiments | https://github.com/Seagate/cortx-experiments | #cortx-experiments | https://github.com/Seagate/cortx-experiments/issues | https://github.com/Seagate/cortx-experiments/discussions | https://github.com/Seagate/cortx-experiments/pulls |
