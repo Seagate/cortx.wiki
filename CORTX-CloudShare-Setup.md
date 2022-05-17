@@ -24,6 +24,10 @@ Click the link in the e-mail to “access your self-paced class”
 ### Step 2: 
 Once you log in you should see your Virtual Machines booting up, as can be seen by the spinning circle in the top tab.
 
+Credentials:
+
+root/CortxP@ssword190!
+
 _**Wait a couple of minutes for all the machines to be 100% before proceeding on.**_
 
 You should see a terminal like shown in this screenshot:
@@ -70,8 +74,8 @@ This will list the commands available if you have never used aws s3 cli before.
 * Once you login once this issue seems to go away
 
 * Credentials for the instance: 
-                    * username/password 
+                    * 
                     * cortx/opensource!
-                    * root/CortxP@ssword190!
+                    * 
  
 Happy hackathoning!  Please reach out to us in Slack if you have any questions with any of this.
