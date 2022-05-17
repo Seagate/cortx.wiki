@@ -4,16 +4,18 @@ The CloudShare environment gives you access to a CORTX instance running on a rem
 
 In this walkthrough we will show you
 
-*   [**How to setup your CORTX instance**](https://github.com/Seagate/cortx/wiki/CORTX-Cloudshare-Setup-for-April-Hackathon-2021#how-to-setup-your-cortx-instance)
-*   [**How to read and write data to your CORTX instance**](https://github.com/Seagate/cortx/wiki/CORTX-Cloudshare-Setup-for-April-Hackathon-2021#how-to-read-and-write-data-to-your-cortx-instance)
-*   [**How to manage your CORTX instance and create and manage S3 accounts**](https://github.com/Seagate/cortx/wiki/CORTX-Cloudshare-Setup-for-April-Hackathon-2021#how-to-add-new-s3-accounts)
+*   How to setup your CORTX instance
+*   How to read and write data to your CORTX instance
+*   How to manage your CORTX instance and create and manage S3 accounts
 
 # How to Setup your CORTX instance.
 
 **Pre-requisites:**  
-Before you start you should have received an e-mail from 'donotreply@cloudshare.com' like the one below which should have a subject line like 'Your virtual lab for "July 2021 CORTX Hackathon"'.  If you have not received an email like this, please let us know in slack and we will send you an invitation.
+Before you start you should have received an e-mail from 'donotreply@cloudshare.com' like the one below which should have a subject line like 'Patrick Hession of Seagate has invited you to try the "CORTX RGW OVA Hackathon"'.  If you have not received an email like this, please let us know in slack and we will send you an invitation.
 
-![](https://user-images.githubusercontent.com/54765993/127180125-50004fbb-77dd-4d02-a993-529209b98c9a.png)
+
+![first](https://user-images.githubusercontent.com/23244853/168901928-51a1a502-a0da-4ade-9bdc-5b8b6071c27a.PNG)
+
 
 ![](https://user-images.githubusercontent.com/950172/115115878-9e2c5080-9f4b-11eb-9f5b-ee67c73c9a9c.png)
 
