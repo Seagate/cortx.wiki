@@ -69,7 +69,9 @@ This will list the commands available if you have never used aws s3 cli before.
 
 * Once you login once this issue seems to go away
 
-* username/password cortx/opensource!
-                    root/CortxP@ssword190!
+* Credentials for the instance: 
+                    * username/password 
+                    * cortx/opensource!
+                    * root/CortxP@ssword190!
  
 Happy hackathoning!  Please reach out to us in Slack if you have any questions with any of this.
