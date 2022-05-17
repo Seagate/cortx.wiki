@@ -16,53 +16,22 @@ Before you start you should have received an e-mail from 'donotreply@cloudshare.
 
 ![first](https://user-images.githubusercontent.com/23244853/168901928-51a1a502-a0da-4ade-9bdc-5b8b6071c27a.PNG)
 
-
-![](https://user-images.githubusercontent.com/950172/115115878-9e2c5080-9f4b-11eb-9f5b-ee67c73c9a9c.png)
-
 ---
 
-### Step 1: Click the link in the e-mail to “access your self-paced class”
+### Step 1: 
+Click the link in the e-mail to “access your self-paced class”
 
-### Step 2: Once you log in you should see your three Virtual Machines booting up, as can be seen by the spinning circles in the top tabs.
+### Step 2: 
+Once you log in you should see your Virtual Machines booting up, as can be seen by the spinning circle in the top tab.
 
 _**Wait a couple of minutes for all the machines to be 100% before proceeding on.**_
 
-You should see 3 machines as in this screenshot:
+You should see a terminal like shown in this screenshot:
 
-![](https://user-images.githubusercontent.com/2047294/115277272-4df6ef00-a101-11eb-9cba-49a6bd5bf736.png)
+![third](https://user-images.githubusercontent.com/23244853/168902414-bb9f93c9-2f6d-4e16-b20d-5ed390d95da3.PNG)
 
-1.  **cortx-va-1.0.3**
-    1.  in the screenshot, this one has not yet finished as can be seen by the spinning circle
-    2.  this is the virtual machine (VM) in which CORTX itself runs
-    3.  this VM has two important networking interfaces
-        1.  one for the S3 data interface which is publicly accessible
-        2.  one for the management interface which is only accessible within the CloudShare environment
-2.  **Ubuntu 20.04 LTS Server Singleton**
-    1.  in the screenshot, this one has finished as can be seen by the lack of a spinning circle
-    2.  this is a dhcp server that is necessary for proper networking and accessibility
-    3.  you should not need to interact with this VM so please feel free to just ignore it
-3.  **Windows Server 2019 Standard**
-    1.  in the screenshot, this one has finished
-    2.  as stated above, the CORTX management interface is only accessible within the CloudShare environment
-    3.  this is the system which you will use to manage your CORTX instance
-    4.  for example, if you need to create an S3 account, you would use this VM to do so
-        1.  Note however that you should not need to create an S3 account for typical integrations since we already created one for you (details below)
-
-### Step 3: Select the cortx-va-1.03 machine
-
-Now click on the 'cortx-va-1.0.3' tab and you should see a terminal window like in the below:
-
-![](https://user-images.githubusercontent.com/950172/115271592-58f65300-a0f2-11eb-846d-3f0100f44ab3.png)
-
-### Step 4: Perform a critical networking step by pasting this into the terminal window: 
-
-```sudo route add default gw 192.168.2.1 ens33```
-
-(specifically what you are doing by the way is adding the default route to the gateway)
-
-_**Hint: To copy and paste use the virtual keyboard on the left-hand menu**_
-
-![](https://user-images.githubusercontent.com/950172/114910942-55ea2280-9dd3-11eb-8651-6be42d5ed556.png)
+### Step 3: 
+Make sure you are root user `sudo su -`
 
 # How to Read and Write data to your CORTX instance
 
