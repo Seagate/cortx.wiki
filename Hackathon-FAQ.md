@@ -115,3 +115,7 @@ Instructions about the passwords are contained in the respective guides for runn
 ### Where can I find more resources?
 
 First, check the “Resources” tab of Devpost. If what you’re looking for is not there, please reference our GitHub repositories. You can access several guides from the top-level README, including an API guide, installation guide, configuration guide, and more. You can also talk to us directly in our Slack! You should receive an invitation to it, but if you’d like a direct link, you can join it by clicking [here.](http://cortx.link/join-slack)
+
+### I cannot connect to my CloudShare instance?
+
+Try to connect to the instance via ssh. `ssh root@<external address on CloudShare instance>` the password for this will be: CortxP@ssword190!
