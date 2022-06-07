@@ -1,5 +1,5 @@
 **TLDR;** This document describes out community triage, how it works, who does it and what to expect. 
-Questions? justin.woo@seagate.com and patrick.hession@seagate.com
+Questions? patrick.hession@seagate.com
 
 Triage members [Opensource Community]:  
 ===============
