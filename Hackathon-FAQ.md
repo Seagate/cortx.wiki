@@ -108,7 +108,7 @@ Sorry to hear that. Please try to reboot and your system should be up and runnin
 
 ### How do I get root access?
 
-At the terminal, enter `su - root` followed by your password. Note that using Kubernetes 1.23 or CentOS 7.9 is the surest way to avoid errors as they are our most tested platforms. 
+At the terminal, enter `sudo su root` followed by your password. Note that using Kubernetes 1.23 or CentOS 7.9 is the surest way to avoid errors as they are our most tested platforms. 
 
 Instructions about the passwords are contained in the respective guides for running CORTX using the provided OVA image and for running CORTX via Kubernetes. See those guides for more details but the basic answer is that you use ‘cortx’ as the username and ‘opensource!’ as the password and then use ‘sudo su -’ to switch to root. When using k8s, simply set your own passwords in the solution.yaml file. 
 
@@ -119,3 +119,9 @@ First, check the “Resources” tab of Devpost. If what you’re looking for is
 ### I cannot connect to my CloudShare instance?
 
 Try to connect to the instance via ssh. `ssh root@<external address on CloudShare instance>` the password for this will be: CortxP@ssword190!
+
+### How do I create a PR with my integration?
+
+Check out this video - 
+https://user-images.githubusercontent.com/23244853/177319190-863bc588-b445-4d6c-ba87-9a866d75cdcc.mp4
+
