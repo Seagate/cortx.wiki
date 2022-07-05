@@ -122,6 +122,5 @@ Try to connect to the instance via ssh. `ssh root@<external address on CloudShar
 
 ### How do I create a PR with my integration?
 
-Check out this video - 
-https://user-images.githubusercontent.com/23244853/177319190-863bc588-b445-4d6c-ba87-9a866d75cdcc.mp4
+Check out this [video](https://user-images.githubusercontent.com/23244853/177319190-863bc588-b445-4d6c-ba87-9a866d75cdcc.mp4)
 
